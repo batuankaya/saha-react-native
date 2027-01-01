@@ -1,0 +1,102 @@
+[
+  {
+    "id": "son_yetenek_0",
+    "tip": "erken",
+    "tetik": { "bar": "yetenek", "yon": "alt" },
+    "baslik": "Unutuldun",
+    "metin": "Antrenman sahasında bile adın geçmiyor artık. Kontratın bitti, kimse aramadı.",
+    "oncelik": 0
+  },
+  {
+    "id": "son_fitness_0",
+    "tip": "erken",
+    "tetik": { "bar": "fitness", "yon": "alt" },
+    "baslik": "Beden Dayanmadı",
+    "metin": "Doktor raporu tek sayfa. Bir daha profesyonel maça çıkamayacaksın.",
+    "oncelik": 0
+  },
+  {
+    "id": "son_fitness_0_genc",
+    "tip": "erken",
+    "tetik": { "bar": "fitness", "yon": "alt" },
+    "kosul": { "yas_max": 25, "gerekli_flag": ["agir_sakatlik_gecirdi"] },
+    "baslik": "Yirmi Dördünde",
+    "metin": "O derbide sedyeye yattığında yirmi ikiydin. Bir daha hiç eskisi gibi olmadı.",
+    "oncelik": 10
+  },
+  {
+    "id": "son_itibar_0",
+    "tip": "erken",
+    "tetik": { "bar": "itibar", "yon": "alt" },
+    "baslik": "Kimse İmza Atmıyor",
+    "metin": "Yeteneğini kimse tartışmıyor. Sadece kimse seni soyunma odasında istemiyor.",
+    "oncelik": 0
+  },
+  {
+    "id": "son_itibar_100",
+    "tip": "erken",
+    "tetik": { "bar": "itibar", "yon": "ust" },
+    "baslik": "Tükendin",
+    "metin": "Yirmi yedi yaşında bıraktın. Herkes sebebini sordu, kimse cevabı dinlemedi.",
+    "oncelik": 0
+  },
+  {
+    "id": "son_para_0",
+    "tip": "erken",
+    "tetik": { "bar": "para", "yon": "alt" },
+    "baslik": "Çalışmak Zorundasın",
+    "metin": "Futbol artık bir masraf. Pazartesi sabahı başka bir işe başlıyorsun.",
+    "oncelik": 0
+  },
+  {
+    "id": "son_para_100",
+    "tip": "erken",
+    "tetik": { "bar": "para", "yon": "ust" },
+    "baslik": "Motivasyon Bitti",
+    "metin": "Kazanacağını kazandın. Antrenmana gitmek için bir sebep kalmadı.",
+    "oncelik": 0
+  },
+  {
+    "id": "son_kariyer_sakatligi",
+    "tip": "erken",
+    "tetik": { "olay": "kariyer_sakatligi" },
+    "baslik": "Tek Bir Müdahale",
+    "metin": "Rakip topa değil sana geldi. Kırk saniye sonra kariyerin bitmişti.",
+    "oncelik": 0
+  },
+  {
+    "id": "son_efsane",
+    "tip": "emeklilik",
+    "tetik": { "yas": 38 },
+    "kosul": { "sayac": { "kupa": { "min": 3 }, "kulup_sayisi": { "max": 2 } } },
+    "baslik": "Efsane",
+    "metin": "Tek forma, üç kupa, yirmi yıl. Tribünde senin adını taşıyan bir blok var.",
+    "oncelik": 30
+  },
+  {
+    "id": "son_geri_donuscu",
+    "tip": "emeklilik",
+    "tetik": { "yas": 38 },
+    "kosul": { "gerekli_flag": ["agir_sakatlik_gecirdi"] },
+    "baslik": "Geri Dönüşçü",
+    "metin": "Sana bir daha oynayamazsın dediler. On iki yıl daha oynadın.",
+    "oncelik": 25
+  },
+  {
+    "id": "son_gezgin",
+    "tip": "emeklilik",
+    "tetik": { "yas": 38 },
+    "kosul": { "sayac": { "kulup_sayisi": { "min": 6 } } },
+    "baslik": "Gezgin",
+    "metin": "Yedi kulüp, dört ülke. Hiçbir tribün seni tam olarak kendinden saymadı.",
+    "oncelik": 20
+  },
+  {
+    "id": "son_sessiz_emekli",
+    "tip": "emeklilik",
+    "tetik": { "yas": 38 },
+    "baslik": "Sessiz Emekli",
+    "metin": "Büyük bir kupa yok, büyük bir skandal da. Yirmi yıl oynadın ve bıraktın.",
+    "oncelik": 0
+  }
+]

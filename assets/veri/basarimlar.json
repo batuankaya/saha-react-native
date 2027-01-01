@@ -1,0 +1,121 @@
+[
+  {
+    "id": "emekli_oldu",
+    "ad": "Sonuna kadar",
+    "ipucu": "Bir kariyeri emekliliğe kadar götür.",
+    "son": ["son_efsane", "son_gezgin", "son_sessiz_emekli", "son_geri_donuscu"]
+  },
+  {
+    "id": "efsane",
+    "ad": "Efsane",
+    "ipucu": "Adın senden sonra da anılsın.",
+    "son": ["son_efsane"]
+  },
+  {
+    "id": "gezgin",
+    "ad": "Gezgin",
+    "ipucu": "Kaç şehir gördüğünü unutacak kadar çok taşın.",
+    "son": ["son_gezgin"]
+  },
+  {
+    "id": "sessiz_emekli",
+    "ad": "Sessiz veda",
+    "ipucu": "Gürültü çıkarmadan bitir.",
+    "son": ["son_sessiz_emekli"]
+  },
+  {
+    "id": "geri_donduk",
+    "ad": "Geri döndü",
+    "ipucu": "Ağır bir sakatlıktan sonra kariyeri yine de sonuna götür.",
+    "son": ["son_geri_donuscu"]
+  },
+  {
+    "id": "ilk_kupa",
+    "ad": "Vitrin açıldı",
+    "ipucu": "Bir kupa kaldır.",
+    "kosul": { "sayac": { "kupa": { "min": 1 } } }
+  },
+  {
+    "id": "dolu_vitrin",
+    "ad": "Dolu vitrin",
+    "ipucu": "Üç kupa kaldır.",
+    "kosul": { "sayac": { "kupa": { "min": 3 } } }
+  },
+  {
+    "id": "milli",
+    "ad": "Marş çalarken",
+    "ipucu": "Milli formayı giy.",
+    "kosul": { "sayac": { "milli_mac": { "min": 1 } } }
+  },
+  {
+    "id": "cok_kulup",
+    "ad": "Beş bavul",
+    "ipucu": "Dört ayrı kulüpte oyna.",
+    "kosul": { "sayac": { "kulup_sayisi": { "min": 4 } } }
+  },
+  {
+    "id": "tek_kulup",
+    "ad": "Tek forma",
+    "ipucu": "Tek bir kulüpte oynayıp emekli ol.",
+    "son": ["son_efsane", "son_gezgin", "son_sessiz_emekli", "son_geri_donuscu"],
+    "kosul": { "sayac": { "kulup_sayisi": { "max": 1 } } }
+  },
+  {
+    "id": "kaptan",
+    "ad": "Pazubant",
+    "ipucu": "Takımın kaptanı ol.",
+    "kosul": { "gerekli_flag": ["kaptan_oldu"] }
+  },
+  {
+    "id": "profesyonel",
+    "ad": "İmza",
+    "ipucu": "İlk profesyonel sözleşmeni imzala.",
+    "kosul": { "gerekli_flag": ["profesyonel"] }
+  },
+  {
+    "id": "yurtdisi",
+    "ad": "Pasaport",
+    "ipucu": "Yurt dışında bir kulübe transfer ol.",
+    "kosul": { "gerekli_flag": ["yurtdisinda"] }
+  },
+  {
+    "id": "diplomali",
+    "ad": "Diplomalı",
+    "ipucu": "Okulu bırakmadan profesyonel ol.",
+    "kosul": {
+      "gerekli_flag": ["profesyonel"],
+      "yasak_flag": ["okulu_birakti"]
+    }
+  },
+  {
+    "id": "baba",
+    "ad": "Tribünde iki kişi",
+    "ipucu": "Kariyerin sürerken baba ol.",
+    "kosul": { "gerekli_flag": ["baba_oldu"] }
+  },
+  {
+    "id": "antrenor_adayi",
+    "ad": "Kenara geçmek",
+    "ipucu": "Sahayı bırakmadan antrenörlük kursuna başla.",
+    "kosul": { "gerekli_flag": ["antrenorluk_kursu"] }
+  },
+  {
+    "id": "otuz_dort",
+    "ad": "Hâlâ sahada",
+    "ipucu": "34 yaşını sahada karşıla.",
+    "yas_min": 34
+  },
+  {
+    "id": "kusursuz_dogum",
+    "ad": "Her şey yerinde",
+    "ipucu": "Çok az çocuğa nasip olan başlangıçla doğ.",
+    "baslangic": ["kusursuz_cocuk"]
+  },
+  {
+    "id": "zor_yerden",
+    "ad": "Zor yerden",
+    "ipucu": "Eli dar bir evde doğup emekliliğe ulaş.",
+    "baslangic": ["zor_baslangic"],
+    "son": ["son_efsane", "son_gezgin", "son_sessiz_emekli", "son_geri_donuscu"]
+  }
+]

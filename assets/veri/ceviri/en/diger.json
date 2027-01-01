@@ -1,0 +1,228 @@
+{
+ "karakterler": {
+  "baba": {
+   "ad": "Dad"
+  },
+  "anne": {
+   "ad": "Mum"
+  },
+  "hoca": {
+   "ad": "Coach"
+  },
+  "menajer": {
+   "ad": "Agent"
+  },
+  "doktor": {
+   "ad": "Club Doctor"
+  },
+  "kaptan": {
+   "ad": "Captain"
+  },
+  "gazeteci": {
+   "ad": "Journalist"
+  },
+  "es": {
+   "ad": "Partner"
+  },
+  "rakip": {
+   "ad": "Young Rival"
+  },
+  "abi": {
+   "ad": "Older Boy"
+  }
+ },
+ "sonlar": {
+  "son_yetenek_0": {
+   "baslik": "Forgotten",
+   "metin": "Your name is not even mentioned on the training pitch anymore. Your contract ended and nobody called."
+  },
+  "son_fitness_0": {
+   "baslik": "The Body Gave Out",
+   "metin": "The doctor's report is one page long. You will never play professional football again."
+  },
+  "son_fitness_0_genc": {
+   "baslik": "At Twenty-Four",
+   "metin": "You were twenty-two when they carried you off in that derby. You were never quite the same again."
+  },
+  "son_itibar_0": {
+   "baslik": "Nobody Signs You",
+   "metin": "Nobody doubts your talent. But nobody wants you in their dressing room."
+  },
+  "son_itibar_100": {
+   "baslik": "Burned Out",
+   "metin": "You quit at twenty-seven. Everyone asked why. Nobody listened to the answer."
+  },
+  "son_para_0": {
+   "baslik": "You Have to Work",
+   "metin": "Football is just an expense now. On Monday morning you start another job."
+  },
+  "son_para_100": {
+   "baslik": "No More Reason",
+   "metin": "You won everything there was to win. No reason left to go to training."
+  },
+  "son_kariyer_sakatligi": {
+   "baslik": "One Tackle",
+   "metin": "He went for you, not the ball. Forty seconds later, your career was over."
+  },
+  "son_efsane": {
+   "baslik": "Legend",
+   "metin": "One shirt, three trophies, twenty years. There is a stand section that carries your name."
+  },
+  "son_geri_donuscu": {
+   "baslik": "The Comeback",
+   "metin": "They told you that you would never play again. You played twelve more years."
+  },
+  "son_gezgin": {
+   "baslik": "Wanderer",
+   "metin": "Seven clubs, four countries. No stand ever quite counted you as one of its own."
+  },
+  "son_sessiz_emekli": {
+   "baslik": "Quiet Retirement",
+   "metin": "No great trophy, no great scandal. You played twenty years and walked away."
+  }
+ },
+ "basarimlar": {
+  "emekli_oldu": {
+   "ad": "All the Way",
+   "ipucu": "Take a career all the way to retirement."
+  },
+  "efsane": {
+   "ad": "Legend",
+   "ipucu": "Let your name be remembered after you."
+  },
+  "gezgin": {
+   "ad": "Wanderer",
+   "ipucu": "Pack your bags so often you forget how many cities you have seen."
+  },
+  "sessiz_emekli": {
+   "ad": "Quiet Goodbye",
+   "ipucu": "Finish without making a sound."
+  },
+  "geri_donduk": {
+   "ad": "Came Back",
+   "ipucu": "After a serious injury, still take your career to the end."
+  },
+  "ilk_kupa": {
+   "ad": "Cabinet Opened",
+   "ipucu": "Lift a trophy."
+  },
+  "dolu_vitrin": {
+   "ad": "Full Cabinet",
+   "ipucu": "Lift three trophies."
+  },
+  "milli": {
+   "ad": "During the Anthem",
+   "ipucu": "Wear the national shirt."
+  },
+  "cok_kulup": {
+   "ad": "Five Suitcases",
+   "ipucu": "Play for four different clubs."
+  },
+  "tek_kulup": {
+   "ad": "One Shirt",
+   "ipucu": "Play for one club only and retire."
+  },
+  "kaptan": {
+   "ad": "Armband",
+   "ipucu": "Become your team's captain."
+  },
+  "profesyonel": {
+   "ad": "Signature",
+   "ipucu": "Sign your first professional contract."
+  },
+  "yurtdisi": {
+   "ad": "Passport",
+   "ipucu": "Transfer to a club abroad."
+  },
+  "diplomali": {
+   "ad": "With Diploma",
+   "ipucu": "Turn professional without leaving school."
+  },
+  "baba": {
+   "ad": "Two in the Stands",
+   "ipucu": "Become a father while your career is still going."
+  },
+  "antrenor_adayi": {
+   "ad": "Moving to the Sideline",
+   "ipucu": "Start coaching courses before leaving the pitch."
+  },
+  "otuz_dort": {
+   "ad": "Still on the Pitch",
+   "ipucu": "Reach your thirty-fourth birthday on the pitch."
+  },
+  "kusursuz_dogum": {
+   "ad": "Everything in Place",
+   "ipucu": "Be born into one of the rarest starts."
+  },
+  "zor_yerden": {
+   "ad": "From Hard Ground",
+   "ipucu": "Be born in a tight-budget home and make it to retirement."
+  }
+ },
+ "kokenler": {
+  "tr": {
+   "ad": "Türkiye"
+  },
+  "br": {
+   "ad": "South America"
+  },
+  "de": {
+   "ad": "Europe"
+  }
+ },
+ "profiller": {
+  "siradan": {
+   "ad": "Ordinary Kid"
+  },
+  "yetenekli": {
+   "ad": "Born with a Gift"
+  },
+  "dayanikli": {
+   "ad": "The Kid Who Never Tires"
+  },
+  "varlikli": {
+   "ad": "Comfortable Home"
+  },
+  "zor_baslangic": {
+   "ad": "Tight-Budget Home"
+  },
+  "gec_gelisen": {
+   "ad": "Late Bloomer"
+  },
+  "kusursuz_cocuk": {
+   "ad": "Everything in Order"
+  }
+ },
+ "mekanlar": {
+  "mahalle_sahasi": {
+   "ad": "Street Pitch"
+  },
+  "altyapi_tesisi": {
+   "ad": "Youth Facility"
+  },
+  "soyunma_odasi": {
+   "ad": "Changing Room"
+  },
+  "stadyum": {
+   "ad": "Stadium"
+  },
+  "hastane": {
+   "ad": "Hospital"
+  },
+  "otobus": {
+   "ad": "Team Bus"
+  },
+  "mutfak": {
+   "ad": "Home Kitchen"
+  },
+  "basin_odasi": {
+   "ad": "Press Room"
+  },
+  "antrenman": {
+   "ad": "Training Pitch"
+  },
+  "otel_odasi": {
+   "ad": "Hotel Room"
+  }
+ }
+}

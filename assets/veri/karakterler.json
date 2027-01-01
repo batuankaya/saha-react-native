@@ -1,0 +1,105 @@
+{
+  "baba": {
+    "ad": "Baba",
+    "not": "8'de en büyük destekçin, 22'de menajerinle kavga eden, 34'te 'yeter oğlum' diyen",
+    "portre": "baba.png",
+    "gorunus": "in his 50s, thick moustache, stubble, worn brown jacket, tired but warm eyes",
+    "bolge": {
+      "br": {
+        "portre": "baba_br.png",
+        "gorunus": "in his 40s, dark brown skin, short curly greying hair, thin moustache, faded yellow work shirt with rolled sleeves, tired but warm eyes"
+      },
+      "de": {
+        "portre": "baba_de.png",
+        "gorunus": "in his 50s, fair skin, thinning grey-blond hair, reading glasses pushed up on his forehead, quilted navy vest over a checked shirt, tired but proud eyes"
+      }
+    },
+    "bolge_kaynagi": "koken"
+  },
+  "anne": {
+    "ad": "Anne",
+    "not": "Okul ve güvenlik tarafı. Futbola karşı değil, sadece B planı istiyor.",
+    "portre": "anne.png",
+    "gorunus": "in her 40s, hair tied up, green cardigan, arms folded, anxious and tender",
+    "bolge": {
+      "br": {
+        "portre": "anne_br.png",
+        "gorunus": "in her late 30s, brown skin, curly dark hair tied back with a cloth band, simple light blue cleaner's uniform, arms folded, anxious and tender"
+      },
+      "de": {
+        "portre": "anne_de.png",
+        "gorunus": "in her 40s, fair skin, short light brown bob, rust-coloured knit sweater, arms folded, anxious and tender"
+      }
+    },
+    "bolge_kaynagi": "koken"
+  },
+  "hoca": {
+    "ad": "Altyapı Hocası",
+    "not": "Disiplin ve ilk gerçek reddedilme. Yıllar sonra tekrar karşına çıkar.",
+    "portre": "hoca.png",
+    "gorunus": "in his 60s, bald, heavy brows, whistle around his neck, navy tracksuit top, stern look",
+    "bolge": {
+      "br": {
+        "portre": "hoca_br.png",
+        "gorunus": "in his 50s, brown skin, grey stubble, sun-worn face, faded cap, whistle around his neck, plain white polo shirt, stern look"
+      },
+      "de": {
+        "portre": "hoca_de.png",
+        "gorunus": "in his 50s, pale skin, short blond-grey hair, rimless glasses, whistle around his neck, plain dark grey training jacket zipped to the chin, stern look"
+      }
+    }
+  },
+  "menajer": {
+    "ad": "Menajer",
+    "not": "Çıkarcı ve samimiyetsiz, ama yılda bir kez acı bir doğru söyler.",
+    "portre": "menajer.png",
+    "gorunus": "in his 40s, slicked-back hair, sunglasses pushed up on his forehead, black leather jacket, gold watch, a smirk"
+  },
+  "doktor": {
+    "ad": "Kulüp Doktoru",
+    "not": "Her sakatlık kararında karşında. Oyunun en sevilen/nefret edilen yüzü olacak.",
+    "portre": "doktor.png",
+    "gorunus": "a woman in her 30s, ponytail, white coat, stethoscope around her neck, calm and composed"
+  },
+  "kaptan": {
+    "ad": "Kaptan",
+    "not": "Soyunma odası siyaseti.",
+    "portre": "kaptan.png",
+    "gorunus": "in his 30s, short hair, broken nose, captain's armband, plain football shirt, set jaw"
+  },
+  "gazeteci": {
+    "ad": "Gazeteci",
+    "not": "İtibar barını en çok oynatan kişi.",
+    "portre": "gazeteci.png",
+    "gorunus": "in his 40s, glasses, messy hair, press pass clipped to his collar, microphone in hand, inquisitive"
+  },
+  "es": {
+    "ad": "Eş",
+    "not": "Kariyer-hayat gerilimi. Zirve aşamasının duygusal omurgası.",
+    "portre": "es.png",
+    "gorunus": "in her 30s, long wavy hair, plain blouse, calm and direct gaze"
+  },
+  "rakip": {
+    "ad": "Genç Rakip",
+    "not": "29 yaştan sonra belirir. Bir zamanlar sendin.",
+    "portre": "rakip.png",
+    "gorunus": "18 years old, modern short haircut, earring, bright new football shirt, cocky grin"
+  },
+  "abi": {
+    "ad": "Mahalle Abisi",
+    "not": "Sadece Sokak aşamasında. Sertliği ve sokak zekasını öğreten kişi.",
+    "portre": "abi.png",
+    "gorunus": "in his late 20s, short beard, gold chain, black tracksuit, shoulders back in a street stance",
+    "bolge": {
+      "br": {
+        "portre": "abi_br.png",
+        "gorunus": "in his early 20s, dark skin, short braided hair, sleeveless plain green shirt, thin silver chain, easy confident grin"
+      },
+      "de": {
+        "portre": "abi_de.png",
+        "gorunus": "in his mid 20s, fair skin, messy sandy hair, light stubble, plain olive rain jacket, half smile"
+      }
+    },
+    "bolge_kaynagi": "koken"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "profiller": [
+    {
+      "id": "siradan",
+      "ad": "Siradan cocuk",
+      "agirlik": 50,
+      "araliklar": {
+        "yetenek": [
+          40,
+          56
+        ],
+        "fitness": [
+          40,
+          56
+        ],
+        "itibar": [
+          42,
+          56
+        ],
+        "para": [
+          40,
+          58
+        ]
+      }
+    },
+    {
+      "id": "yetenekli",
+      "ad": "Ayagi dogustan yatkin",
+      "agirlik": 12,
+      "araliklar": {
+        "yetenek": [
+          60,
+          70
+        ],
+        "fitness": [
+          44,
+          56
+        ],
+        "itibar": [
+          46,
+          56
+        ],
+        "para": [
+          38,
+          52
+        ]
+      }
+    },
+    {
+      "id": "dayanikli",
+      "ad": "Yorulmayan cocuk",
+      "agirlik": 11,
+      "araliklar": {
+        "yetenek": [
+          42,
+          54
+        ],
+        "fitness": [
+          62,
+          72
+        ],
+        "itibar": [
+          44,
+          54
+        ],
+        "para": [
+          38,
+          52
+        ]
+      }
+    },
+    {
+      "id": "varlikli",
+      "ad": "Rahat bir evin cocugu",
+      "agirlik": 8,
+      "araliklar": {
+        "yetenek": [
+          42,
+          54
+        ],
+        "fitness": [
+          44,
+          56
+        ],
+        "itibar": [
+          50,
+          62
+        ],
+        "para": [
+          60,
+          74
+        ]
+      }
+    },
+    {
+      "id": "zor_baslangic",
+      "ad": "Eli dar bir evin cocugu",
+      "agirlik": 12,
+      "araliklar": {
+        "yetenek": [
+          46,
+          60
+        ],
+        "fitness": [
+          40,
+          52
+        ],
+        "itibar": [
+          40,
+          52
+        ],
+        "para": [
+          28,
+          40
+        ]
+      }
+    },
+    {
+      "id": "gec_gelisen",
+      "ad": "Gec acilan",
+      "agirlik": 6,
+      "araliklar": {
+        "yetenek": [
+          32,
+          44
+        ],
+        "fitness": [
+          52,
+          64
+        ],
+        "itibar": [
+          40,
+          52
+        ],
+        "para": [
+          40,
+          56
+        ]
+      }
+    },
+    {
+      "id": "kusursuz_cocuk",
+      "ad": "Her sey yerinde",
+      "agirlik": 1,
+      "araliklar": {
+        "yetenek": [
+          64,
+          74
+        ],
+        "fitness": [
+          64,
+          74
+        ],
+        "itibar": [
+          50,
+          60
+        ],
+        "para": [
+          58,
+          70
+        ]
+      }
+    }
+  ],
+  "kokenler": [
+    {
+      "id": "tr",
+      "ad": "Türkiye",
+      "agirlik": 65,
+      "bolgeler": [
+        "genel",
+        "tr"
+      ]
+    },
+    {
+      "id": "br",
+      "ad": "Güney Amerika",
+      "agirlik": 20,
+      "bolgeler": [
+        "genel",
+        "br"
+      ],
+      "flag_ver": [
+        "koken_br"
+      ],
+      "bar_farki": {
+        "yetenek": 6,
+        "para": -8
+      }
+    },
+    {
+      "id": "de",
+      "ad": "Avrupa",
+      "agirlik": 15,
+      "bolgeler": [
+        "genel",
+        "de"
+      ],
+      "flag_ver": [
+        "koken_de"
+      ],
+      "bar_farki": {
+        "para": 8,
+        "fitness": 4,
+        "yetenek": -5
+      }
+    }
+  ]
+}

@@ -1,0 +1,3499 @@
+{
+ "sokak_ilk_krampon": {
+  "metin": "The boots in the window are 800 lira. Your dad looks at the glass, you look at him. Neither of you says a word.",
+  "sol": {
+   "etiket": "Pretend I didn't see."
+  },
+  "sag": {
+   "etiket": "I want them."
+  }
+ },
+ "sokak_karne": {
+  "metin": "Two fails on your report. Mum says no training this week. There's a match tomorrow.",
+  "sol": {
+   "etiket": "I'll go back to my books."
+  },
+  "sag": {
+   "etiket": "I'm playing the match."
+  }
+ },
+ "sokak_buyukler": {
+  "metin": "The older boys are a man short. Come on, kid, they say. Every one of them is two heads taller than you.",
+  "sol": {
+   "etiket": "I'll wait on the side."
+  },
+  "sag": {
+   "etiket": "I'm in.",
+   "sonuclar": [
+    "They floored you the first time you touched the ball. You got up. They floored you again. You got up again.",
+    "You twisted your ankle. You limped home and told no one."
+   ]
+  }
+ },
+ "sokak_kulup_secme": {
+  "metin": "The neighbourhood club is holding trials. Your dad will use his day off. He hasn't taken one in ten years.",
+  "sol": {
+   "etiket": "Forget it, Dad, you have work."
+  },
+  "sag": {
+   "etiket": "Let's go.",
+   "sonuclar": [
+    "The coach shook your dad's hand. Your dad wiped his palm on his trousers, then shook it again.",
+    "The list was short. On the way back your dad bought you an ice cream. He bought himself nothing."
+   ]
+  }
+ },
+ "altyapi_ankara": {
+  "metin": "There are trials in Ankara. The fare will eat this month's rent. Your dad does the sums and doesn't look at you.",
+  "sol": {
+   "etiket": "Let's not go."
+  },
+  "sag": {
+   "etiket": "We're going.",
+   "sonuclar": [
+    "The coach called you aside. He asked your name and made you say it twice.",
+    "They pinned three names to the board. On the bus your dad never said a word."
+   ]
+  }
+ },
+ "altyapi_disiplin": {
+  "metin": "I know where you were last night. Lie to me and we're done talking.",
+  "sol": {
+   "etiket": "I'll tell the truth."
+  },
+  "sag": {
+   "etiket": "I was at home."
+  }
+ },
+ "altyapi_mevki": {
+  "metin": "I'm moving you out of attack. You'll play in midfield. I won't hear arguments.",
+  "sol": {
+   "etiket": "Whatever you say."
+  },
+  "sag": {
+   "etiket": "I'm a striker."
+  }
+ },
+ "altyapi_mevki_sonuc": {
+  "metin": "Three matches in midfield and you've carried the ball more than anyone. I was right.",
+  "sol": {
+   "etiket": "Thank you, coach."
+  },
+  "sag": {
+   "etiket": "I'll still be a striker."
+  }
+ },
+ "esik_ilk_sozlesme": {
+  "metin": "Professional contract. The figure is a joke, but it's three years. Sign it, I'll take care of the rest.",
+  "sol": {
+   "etiket": "I'll wait."
+  },
+  "sag": {
+   "etiket": "I'm signing."
+  }
+ },
+ "zirve_kupa_finali": {
+  "metin": "The final. Your back seized up in the warm-up and you told no one. Your turn in the tunnel.",
+  "sol": {
+   "etiket": "I'll tell the coach."
+  },
+  "sag": {
+   "etiket": "I'll keep quiet.",
+   "sonuclar": [
+    "Ninety minutes. You lifted the cup with your own hands.",
+    "You came off in the thirty-fifth minute. You applauded the cup from the touchline."
+   ]
+  }
+ },
+ "turnuva_ceyrek": {
+  "metin": "Cup quarter-final. The coach wrote eleven names on the board, left one blank and looked at you.",
+  "sol": {
+   "etiket": "I'll wait on the bench."
+  },
+  "sag": {
+   "etiket": "That gap is mine.",
+   "sonuclar": [
+    "In extra time you put it in the net. Nobody sat down on the bus.",
+    "They took you off in the second half. The run ended there."
+   ]
+  }
+ },
+ "turnuva_yari": {
+  "metin": "Semi-final. The captain came over in the warm-up: the team that wins this one is never forgotten, he said.",
+  "sol": {
+   "etiket": "Just don't pass to me."
+  },
+  "sag": {
+   "etiket": "Give me the ball.",
+   "sonuclar": [
+    "Twice in the last ten minutes you cut it out. You won the ticket to the final.",
+    "In the ninetieth minute you lost the ball. The away end sang your name for a long time."
+   ]
+  }
+ },
+ "turnuva_final": {
+  "metin": "The final goes to penalties. The coach reads the list and has left the last spot empty. Everyone stares at the floor.",
+  "sol": {
+   "etiket": "Someone else can take it.",
+   "sonuc_metni": "The centre-back took the ball and scored. In the cup photo you stood in the back row."
+  },
+  "sag": {
+   "etiket": "I'll take the ball.",
+   "sonuclar": [
+    "The keeper dived the wrong way. You didn't let go of the cup all night.",
+    "The keeper knew where you'd go. The stadium fell silent, then the away end began.",
+    "The ball grazed the crossbar and was gone. Nobody looked at you, and that was the worst of it."
+   ],
+   "mini_baslik": "Cup final, last penalty"
+  }
+ },
+ "esik_ilk_penalti": {
+  "metin": "The referee points to the spot. The captain picks up the ball, looks at you, and hands it over.",
+  "sol": {
+   "etiket": "You take it, mate.",
+   "sonuc_metni": "The captain took it and scored. He never handed you the ball again."
+  },
+  "sag": {
+   "etiket": "I'll take it.",
+   "sonuclar": [
+    "It went in. The captain ran over and slapped your shoulder. He never took the ball from you again.",
+    "The keeper saved it. The captain said nothing, which was the hardest part.",
+    "You put it in the stands. That night you switched your phone off."
+   ],
+   "mini_baslik": "Your first penalty"
+  }
+ },
+ "zirve_penalti_derbi": {
+  "metin": "A penalty in the derby. The opposing keeper walked up to the spot, said something and went back.",
+  "sol": {
+   "etiket": "Not tonight.",
+   "sonuc_metni": "You gave the ball to the captain. He scored. As the keeper turned away, he looked at you again."
+  },
+  "sag": {
+   "etiket": "I didn't even hear.",
+   "sonuclar": [
+    "The keeper went the wrong way. You didn't celebrate, you just looked at him.",
+    "The keeper knew where you'd go and waved at you as he got up.",
+    "The ball hit the post and came back. Nobody went for it. Everyone looked at you."
+   ],
+   "mini_baslik": "Derby penalty"
+  }
+ },
+ "zirve_medya_sirki": {
+  "metin": "You're in the headlines every day. Three shows want you this week. Your agent has already said yes to all of them.",
+  "sol": {
+   "etiket": "I'm not going on any."
+  },
+  "sag": {
+   "etiket": "I'll do them all."
+  }
+ },
+ "veda_genc_rakip": {
+  "metin": "He plays your position in training and he's faster than you. The coach is watching both of you.",
+  "sol": {
+   "etiket": "I'll show him the way."
+  },
+  "sag": {
+   "etiket": "I won't give up my place."
+  }
+ },
+ "tr_baskan_borcu": {
+  "metin": "The deferment is sorted. The chairman says you owe him for it. We both know what he means.",
+  "sol": {
+   "etiket": "I owe nothing."
+  },
+  "sag": {
+   "etiket": "At your service."
+  }
+ },
+ "sakatlik_bilek": {
+  "metin": "Sprained ankle. Two weeks out. When I say two weeks, I mean three.",
+  "sol": {
+   "etiket": "I'll rest."
+  },
+  "sag": {
+   "etiket": "I'll play strapped up.",
+   "sonuclar": [
+    "You got through it. Nobody noticed, you included.",
+    "The same ankle. Serious, this time."
+   ]
+  }
+ },
+ "sakatlik_derbi_menisk": {
+  "metin": "The cartilage hasn't settled. But the derby is on Sunday and the coach is asking about you. The decision isn't his.",
+  "sol": {
+   "etiket": "I won't play."
+  },
+  "sag": {
+   "etiket": "I'll play.",
+   "sonuclar": [
+    "You ran ninety minutes. In the eighty-fifth the stands sang your name.",
+    "In the twelfth minute you grabbed your knee. The stretcher was already waiting by the line."
+   ]
+  }
+ },
+ "sokak_takim_secimi": {
+  "metin": "Teams are being picked. Both captains are naming other kids. You're still standing against the wall.",
+  "sol": {
+   "etiket": "I'll wait."
+  },
+  "sag": {
+   "etiket": "I'll make my own team."
+  }
+ },
+ "sokak_yirtik_ayakkabi": {
+  "metin": "The sole of your shoe has come apart. Mum is wrapping it in tape. They'll see it at school tomorrow.",
+  "sol": {
+   "etiket": "I'll go like this."
+  },
+  "sag": {
+   "etiket": "I'll ask for new ones."
+  }
+ },
+ "sokak_gece_maci": {
+  "metin": "The match is at midnight. Dad has turned the TV down and is waiting up for you. School tomorrow.",
+  "sol": {
+   "etiket": "I'll go to bed."
+  },
+  "sag": {
+   "etiket": "I'll watch it."
+  }
+ },
+ "sokak_amca_menajer": {
+  "metin": "A man your uncle knows has come round. He calls himself an agent and has brought a paper for you to sign.",
+  "sol": {
+   "etiket": "I'll ask Dad."
+  },
+  "sag": {
+   "etiket": "I'll sign."
+  }
+ },
+ "sokak_secme_pismanlik": {
+  "metin": "The boy from the neighbourhood got into the club. Dad ate nothing the evening he heard.",
+  "sol": {
+   "etiket": "Next time."
+  },
+  "sag": {
+   "etiket": "I'll go myself."
+  }
+ },
+ "sokak_secme_ikinci_deneme": {
+  "metin": "There's a paper on top of the fridge. Same club, same hour, a new date written on it.",
+  "sol": {
+   "etiket": "I won't be ashamed again."
+  },
+  "sag": {
+   "etiket": "They'll take me this time."
+  }
+ },
+ "sokak_kis_antrenmani": {
+  "metin": "The pitch has frozen over. The older boys came anyway. Your hands are in your pockets and nobody is going home.",
+  "sol": {
+   "etiket": "I'll go home."
+  },
+  "sag": {
+   "etiket": "I'll stay."
+  }
+ },
+ "sokak_anne_bplan": {
+  "metin": "Mum has brought a cram school brochure. She put it on the table, said nothing, went into the kitchen.",
+  "sol": {
+   "etiket": "I'll look at it."
+  },
+  "sag": {
+   "etiket": "No need."
+  }
+ },
+ "sokak_sert_cocuk": {
+  "metin": "Your name is out in the neighbourhood. The little ones keep their distance, the big ones pick you for their side.",
+  "sol": {
+   "etiket": "I'll soften up."
+  },
+  "sag": {
+   "etiket": "I'm fine like this."
+  }
+ },
+ "sokak_harclik": {
+  "metin": "Dad pressed a folded note into your palm. Don't tell anyone, he said.",
+  "sol": {
+   "etiket": "Into the piggy bank."
+  },
+  "sag": {
+   "etiket": "To the boot shop."
+  }
+ },
+ "altyapi_yatili": {
+  "metin": "The academy is boarding. Dad packed your bag himself and didn't say a word all the way to the bus.",
+  "sol": {
+   "etiket": "I can't stay."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "altyapi_ilk_kesim": {
+  "metin": "The list is up on the board. Your name is there, but at the very bottom. The coach is looking at you, not the list.",
+  "sol": {
+   "etiket": "I'll say nothing."
+  },
+  "sag": {
+   "etiket": "I'll ask why."
+  }
+ },
+ "altyapi_boy_olcumu": {
+  "metin": "Measuring day. The doctor read the ruler twice. You're six centimetres behind boys your age.",
+  "sol": {
+   "etiket": "I'll build strength."
+  },
+  "sag": {
+   "etiket": "I'll work on technique."
+  }
+ },
+ "altyapi_sinav_haftasi": {
+  "metin": "Exam week clashes with camp. Mum has stuck the calendar on the fridge, both dates in red.",
+  "sol": {
+   "etiket": "I'll drop camp."
+  },
+  "sag": {
+   "etiket": "I'll drop the exam."
+  }
+ },
+ "altyapi_ilk_kirmizi": {
+  "metin": "Red card. In the dressing room the coach looks at no one, only at you.",
+  "sol": {
+   "etiket": "I'm sorry."
+  },
+  "sag": {
+   "etiket": "He started it."
+  }
+ },
+ "altyapi_menajer_ilk": {
+  "metin": "Someone is waiting after training. He hands you his card and gets your name wrong.",
+  "sol": {
+   "etiket": "I won't give my number."
+  },
+  "sag": {
+   "etiket": "Let's talk."
+  }
+ },
+ "altyapi_ilk_ask": {
+  "metin": "Late for training again. The coach looked at his watch and, this time too, said nothing.",
+  "sol": {
+   "etiket": "Never again."
+  },
+  "sag": {
+   "etiket": "It's worth it."
+  }
+ },
+ "altyapi_kamp_parasi": {
+  "metin": "A tournament abroad. The fee is two of your dad's monthly wages. He took out a loan without asking anyone.",
+  "sol": {
+   "etiket": "Have him cancel it."
+  },
+  "sag": {
+   "etiket": "I'll say nothing."
+  }
+ },
+ "altyapi_a_takim_antrenmani": {
+  "metin": "Tomorrow you train with the first team. The coach wrote your name on the list with his own hand.",
+  "sol": {
+   "etiket": "I'm not ready."
+  },
+  "sag": {
+   "etiket": "I'll be there."
+  }
+ },
+ "altyapi_hoca_kirgin": {
+  "metin": "You've been out of the squad for two weeks. The coach walks past you in training and doesn't even say your name.",
+  "sol": {
+   "etiket": "I'll go and talk to him."
+  },
+  "sag": {
+   "etiket": "I'll show him on the pitch."
+  }
+ },
+ "altyapi_ankara_pismanlik": {
+  "metin": "The boy who went to Ankara got into the academy. His father is telling the whole neighbourhood.",
+  "sol": {
+   "etiket": "I'll ignore it."
+  },
+  "sag": {
+   "etiket": "I'll try again."
+  }
+ },
+ "altyapi_beslenme": {
+  "metin": "Weight check. The doctor looked at the paper and smiled, but not a good smile.",
+  "sol": {
+   "etiket": "I won't change."
+  },
+  "sag": {
+   "etiket": "I'll follow the plan."
+  }
+ },
+ "altyapi_kaptanlik_sorusu": {
+  "metin": "I don't know who to give the armband to on Sunday, the coach said. What do you think. He meant the question.",
+  "sol": {
+   "etiket": "I'll wear it."
+  },
+  "sag": {
+   "etiket": "Let the keeper wear it."
+  }
+ },
+ "altyapi_scout_tribun": {
+  "metin": "Two strangers in the stand, taking notes all match. Nobody knows who they are.",
+  "sol": {
+   "etiket": "I won't change my game."
+  },
+  "sag": {
+   "etiket": "I'll put on a show.",
+   "sonuclar": [
+    "You never let go of the ball for ninety minutes. One of them closed his notebook and started watching you.",
+    "You lost the ball twice. The notebooks closed in the second half."
+   ]
+  }
+ },
+ "esik_kiralik": {
+  "metin": "A lower-league club wants you. Your agent says you'll play. Nobody says you'll play if you stay.",
+  "sol": {
+   "etiket": "I'll stay here."
+  },
+  "sag": {
+   "etiket": "I'll go on loan."
+  }
+ },
+ "esik_ilk_maclar": {
+  "metin": "They called you to warm up. The captain slapped your shoulder and said just keep it simple.",
+  "sol": {
+   "etiket": "I'll keep it simple."
+  },
+  "sag": {
+   "etiket": "I'll show them.",
+   "sonuclar": [
+    "In the ninetieth minute you swivelled and put it in the net.",
+    "You lost the ball and they scored. The captain didn't even look at you on his way off."
+   ]
+  }
+ },
+ "esik_askerlik_tehiri": {
+  "metin": "The deferment papers are incomplete. Your agent says we'll sort it, but not who will.",
+  "sol": {
+   "etiket": "I'll chase it myself."
+  },
+  "sag": {
+   "etiket": "I'll leave it to him."
+  }
+ },
+ "esik_bekleyen_sozlesme": {
+  "metin": "The figure you waited for came, but it's lower than the last one. Someone who represents you sits across the table.",
+  "sol": {
+   "etiket": "I'll refuse."
+  },
+  "sag": {
+   "etiket": "I'm signing."
+  }
+ },
+ "esik_ev_ayriligi": {
+  "metin": "You're moving cities. Your mother opened the suitcase three times to add one more thing.",
+  "sol": {
+   "etiket": "I'll be back soon."
+  },
+  "sag": {
+   "etiket": "I won't look back."
+  }
+ },
+ "esik_yedek_kulubesi": {
+  "metin": "Eight matches on the bench. The coach tells you to warm up, but every time he sends on someone else.",
+  "sol": {
+   "etiket": "I'll be patient."
+  },
+  "sag": {
+   "etiket": "I'll knock on his door."
+  }
+ },
+ "esik_yurtdisi_deneme": {
+  "metin": "A two-week trial in the Netherlands. You pay for the flight, and nobody guarantees anything.",
+  "sol": {
+   "etiket": "I won't risk it."
+  },
+  "sag": {
+   "etiket": "I'll go.",
+   "sonuclar": [
+    "In the second week they offered you a contract. You're the only one who speaks Turkish.",
+    "They thanked you. Nobody saw you off to the airport."
+   ]
+  }
+ },
+ "esik_eski_paylasim": {
+  "metin": "They found a post of yours from three years ago. The screenshot has been going round since morning.",
+  "sol": {
+   "etiket": "I'll post an apology."
+  },
+  "sag": {
+   "etiket": "I'll close the account."
+  }
+ },
+ "esik_ilk_maas": {
+  "metin": "Your first wage came in. Your father asked the amount, regretted asking, and changed the subject.",
+  "sol": {
+   "etiket": "I'll send it home."
+  },
+  "sag": {
+   "etiket": "I'll keep it."
+  }
+ },
+ "esik_gece_hayati": {
+  "metin": "The captain invited the team to dinner. Dinner isn't over at three, someone said, laughing.",
+  "sol": {
+   "etiket": "I'll leave early."
+  },
+  "sag": {
+   "etiket": "I'll stay to the end."
+  }
+ },
+ "esik_pozisyon_savasi": {
+  "metin": "They signed someone for your position. The coach put you both in the squad, and that was a message.",
+  "sol": {
+   "etiket": "I'll double my training."
+  },
+  "sag": {
+   "etiket": "I'll call my agent."
+  }
+ },
+ "esik_ilk_taraftar": {
+  "metin": "A kid stopped you in the street to sign his shirt. He got your name right.",
+  "sol": {
+   "etiket": "I'll take a photo."
+  },
+  "sag": {
+   "etiket": "I'm in a hurry."
+  }
+ },
+ "esik_menajer_degisim": {
+  "metin": "Another agent called. He talks better than yours and promises more.",
+  "sol": {
+   "etiket": "I'll stay loyal."
+  },
+  "sag": {
+   "etiket": "I'll switch."
+  }
+ },
+ "zirve_buyuk_transfer": {
+  "metin": "Your agent called at two in the morning. He sounded excited and didn't say the club's name.",
+  "sol": {
+   "etiket": "I'll stay."
+  },
+  "sag": {
+   "etiket": "Let's talk."
+  }
+ },
+ "zirve_milli_takim": {
+  "metin": "The national squad is out. Your name is on it, but the match date clashes with the club's training camp.",
+  "sol": {
+   "etiket": "I'll stay with the club."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "zirve_tanisma": {
+  "metin": "Midseason, you met someone. The club thinks the coach doesn't need to know.",
+  "sol": {
+   "etiket": "I'll keep it separate."
+  },
+  "sag": {
+   "etiket": "Let everyone know."
+  }
+ },
+ "zirve_dogum_gunu": {
+  "metin": "The birth fell on an away day. Nobody asks anything of you, and that's the worst part.",
+  "sol": {
+   "etiket": "I'll go to the match."
+  },
+  "sag": {
+   "etiket": "I'm at the hospital."
+  }
+ },
+ "zirve_reklam_cekimi": {
+  "metin": "A brand wants your face. The shoot takes three days, and all three are training days.",
+  "sol": {
+   "etiket": "I'll turn it down."
+  },
+  "sag": {
+   "etiket": "I accept."
+  }
+ },
+ "zirve_derbi_linc": {
+  "metin": "You missed a penalty in the derby. Your phone was silent all night. Your social media wasn't.",
+  "sol": {
+   "etiket": "I'll close the account."
+  },
+  "sag": {
+   "etiket": "I'll answer back."
+  }
+ },
+ "zirve_maas_odenmiyor": {
+  "metin": "No wages for three months. The captain is gathering signatures for a petition, and a list is kept of those who don't sign.",
+  "sol": {
+   "etiket": "I won't sign."
+  },
+  "sag": {
+   "etiket": "I'll sign."
+  }
+ },
+ "zirve_kaptanlik_bandi": {
+  "metin": "The captain is injured. He held the armband out to you, and in the dressing room two men looked away.",
+  "sol": {
+   "etiket": "Let someone else wear it."
+  },
+  "sag": {
+   "etiket": "I'll wear it."
+  }
+ },
+ "zirve_yaz_kampi": {
+  "metin": "Four weeks in the off-season. The doctor has drawn up a programme, your agent has arranged a tour.",
+  "sol": {
+   "etiket": "I'll go on the tour."
+  },
+  "sag": {
+   "etiket": "I'll do the programme."
+  }
+ },
+ "zirve_ozel_fizyoterapist": {
+  "metin": "You can hire a private physio. The club's look after everyone, which means they look after no one.",
+  "sol": {
+   "etiket": "The club's is enough."
+  },
+  "sag": {
+   "etiket": "I'll get my own."
+  }
+ },
+ "zirve_tesis_kapisi": {
+  "metin": "Two hundred people at the training ground gate. They aren't coming in, but nobody's leaving either.",
+  "sol": {
+   "etiket": "I'll go to them."
+  },
+  "sag": {
+   "etiket": "I'll leave by the back."
+  }
+ },
+ "zirve_numarayi_isteyen": {
+  "metin": "A kid has come up from the academy and wants your number. He's eighteen. So were you.",
+  "sol": {
+   "etiket": "My number stays mine."
+  },
+  "sag": {
+   "etiket": "Let him have it."
+  }
+ },
+ "zirve_yeni_hoca": {
+  "metin": "In the first meeting the new coach read out everyone's name. He skipped yours, and it was no accident.",
+  "sol": {
+   "etiket": "I'll go and talk to him."
+  },
+  "sag": {
+   "etiket": "I'll answer on the pitch."
+  }
+ },
+ "zirve_kapali_yer": {
+  "metin": "Your teammates found a new place. At the door they collect phones, and nobody asks why.",
+  "sol": {
+   "etiket": "I'm not going."
+  },
+  "sag": {
+   "etiket": "Just once.",
+   "sonuclar": [
+    "You left at four in the morning. Nobody saw a thing.",
+    "A photo was taken at the door, and you're in it."
+   ]
+  }
+ },
+ "zirve_son_hafta": {
+  "metin": "Final week. One point is enough and the coach is thinking of benching you, because you're on a yellow.",
+  "sol": {
+   "etiket": "I'll sit on the bench."
+  },
+  "sag": {
+   "etiket": "I want to play.",
+   "sonuclar": [
+    "Ninety clean minutes. You took the cup in the middle of the pitch.",
+    "A second yellow in the twentieth minute. You waited for the cup in the dressing room."
+   ]
+  }
+ },
+ "zirve_eski_hoca_referans": {
+  "metin": "Your old academy coach called. He needs a reference for a kid, and you're the only person he knows.",
+  "sol": {
+   "etiket": "I'll do what I can."
+  },
+  "sag": {
+   "etiket": "Not now."
+  }
+ },
+ "zirve_menajerin_dogrusu": {
+  "metin": "Your agent tells the truth once a year. This year's: you've got two seasons left, no more.",
+  "sol": {
+   "etiket": "Don't talk rubbish."
+  },
+  "sag": {
+   "etiket": "You're right."
+  }
+ },
+ "zirve_agri_kesici": {
+  "metin": "Take the injection and you play. Don't, and nothing happens. You just don't play.",
+  "sol": {
+   "etiket": "I don't want it."
+  },
+  "sag": {
+   "etiket": "Give me the injection."
+  }
+ },
+ "direnc_kosu_verileri": {
+  "metin": "Your running numbers have dropped. The doctor turned the chart round to show you and said nothing.",
+  "sol": {
+   "etiket": "I'll step up the training."
+  },
+  "sag": {
+   "etiket": "I'll get by on experience."
+  }
+ },
+ "direnc_alt_lig_teklifi": {
+  "metin": "Good money from a lower league. For the first time, your agent didn't look you in the eye saying it.",
+  "sol": {
+   "etiket": "I'll fight on here."
+  },
+  "sag": {
+   "etiket": "I'll take it."
+  }
+ },
+ "direnc_kaptanlik_yuku": {
+  "metin": "The young ones come to you, and so does the board. They don't want the same thing.",
+  "sol": {
+   "etiket": "I'm with the board."
+  },
+  "sag": {
+   "etiket": "I'm with the dressing room."
+  }
+ },
+ "direnc_bos_takvim": {
+  "metin": "He didn't ask when you'd stop. He just showed you three empty months in next summer's calendar.",
+  "sol": {
+   "etiket": "One more season."
+  },
+  "sag": {
+   "etiket": "Let's talk."
+  }
+ },
+ "direnc_programda_bitti": {
+  "metin": "They said you were finished, live on air. The host didn't cut in with “not yet”. He just laughed.",
+  "sol": {
+   "etiket": "I won't answer."
+  },
+  "sag": {
+   "etiket": "I'll go on the show."
+  }
+ },
+ "direnc_ameliyat_karari": {
+  "metin": "Knee clean-up. Three months out, but clean after that. Or you play through the pain. No other way.",
+  "sol": {
+   "etiket": "I'll have the operation."
+  },
+  "sag": {
+   "etiket": "I'll play through the pain."
+  }
+ },
+ "direnc_korfez_teklifi": {
+  "metin": "An offer from the Gulf. Three years of your wages, and nobody watches the matches there.",
+  "sol": {
+   "etiket": "I won't go."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "direnc_genc_rakip_yukselis": {
+  "metin": "He started in your place and scored twice. After the match he called you first. That was the worst part.",
+  "sol": {
+   "etiket": "I'll congratulate him."
+  },
+  "sag": {
+   "etiket": "I won't pick up."
+  }
+ },
+ "direnc_antrenorluk_kursu": {
+  "metin": "Coaching course this winter. The coach put your name down and didn't forget to tell you.",
+  "sol": {
+   "etiket": "Too early."
+  },
+  "sag": {
+   "etiket": "I'll take part."
+  }
+ },
+ "direnc_kendi_sahanda_islik": {
+  "metin": "You were whistled at on your own pitch. Warming up, you heard your name from the stands, and not kindly.",
+  "sol": {
+   "etiket": "I'll wave to the stands."
+  },
+  "sag": {
+   "etiket": "I'll ignore it."
+  }
+ },
+ "direnc_baba_yoruldum": {
+  "metin": "Your father doesn't come to matches any more. “I'm tired,” he said on the phone, but he wasn't talking about himself.",
+  "sol": {
+   "etiket": "One more season, Dad."
+  },
+  "sag": {
+   "etiket": "You're right."
+  }
+ },
+ "veda_son_uzatma": {
+  "metin": "A one-year extension. The money's halved, and your agent chose to tell you over the phone.",
+  "sol": {
+   "etiket": "I'll turn it down."
+  },
+  "sag": {
+   "etiket": "I'll sign."
+  }
+ },
+ "veda_cocugun_maci": {
+  "metin": "Your child's first match is on Saturday. You have a match too, and nobody can do both.",
+  "sol": {
+   "etiket": "My own match."
+  },
+  "sag": {
+   "etiket": "I'll go to the stands."
+  }
+ },
+ "veda_maci_onerisi": {
+  "metin": "The club is offering a testimonial. It's in May, so nobody expects you to finish the season.",
+  "sol": {
+   "etiket": "I'll finish the season."
+  },
+  "sag": {
+   "etiket": "I'll accept."
+  }
+ },
+ "veda_antrenorluk_teklifi": {
+  "metin": "A place has opened up at the academy. The coach didn't say “take my job”, but he didn't say anything else either.",
+  "sol": {
+   "etiket": "I'm still playing."
+  },
+  "sag": {
+   "etiket": "Let's talk."
+  }
+ },
+ "veda_otuz_bes_yasinda_diz": {
+  "metin": "The doctor held the scan up to the light. “This knee isn't thirty-five,” he said. He wasn't joking.",
+  "sol": {
+   "etiket": "I'll ease the load."
+  },
+  "sag": {
+   "etiket": "Carry on as before."
+  }
+ },
+ "veda_son_penalti": {
+  "metin": "A penalty in the ninetieth minute. The captain hands you the ball and the whole stand is on its feet.",
+  "sol": {
+   "etiket": "Let someone else take it."
+  },
+  "sag": {
+   "etiket": "I'll take it.",
+   "sonuclar": [
+    "It's in the net. Twenty years ago, in the street, you'd have put it in the same corner.",
+    "The keeper dived right and read it. Not one voice in the stand went quiet."
+   ]
+  }
+ },
+ "sakatlik_adale": {
+  "metin": "Hamstring. Three weeks if you don't push it, said the doctor, then looked at you and added: you'll push it.",
+  "sol": {
+   "etiket": "I won't push it."
+  },
+  "sag": {
+   "etiket": "I'll make the squad."
+  }
+ },
+ "sakatlik_kasik": {
+  "metin": "The groin pain has been there three months and you've told no one for three months. Today you couldn't walk.",
+  "sol": {
+   "etiket": "I'll have surgery."
+  },
+  "sag": {
+   "etiket": "I'll play on with injections."
+  }
+ },
+ "sakatlik_lisans_disi": {
+  "metin": "Your treatment dragged on. The club took you off the registered list and didn't ask you.",
+  "sol": {
+   "etiket": "I'll stay quiet."
+  },
+  "sag": {
+   "etiket": "I'll go to the board."
+  }
+ },
+ "sakatlik_maas_kesintisi": {
+  "metin": "The treatment dragged on and the clause in your contract kicked in. This month you take home half.",
+  "sol": {
+   "etiket": "I'll accept it."
+  },
+  "sag": {
+   "etiket": "I'll go to a lawyer."
+  }
+ },
+ "sakatlik_omuz": {
+  "metin": "Your shoulder came out and they put it back. It'll go again, said the doctor. He didn't say when.",
+  "sol": {
+   "etiket": "I'll strap it."
+  },
+  "sag": {
+   "etiket": "I'll rest."
+  }
+ },
+ "sakatlik_kafa_carpismasi": {
+  "metin": "You clashed heads. You laughed when asked what day it was, but couldn't answer.",
+  "sol": {
+   "etiket": "I'll play on."
+  },
+  "sag": {
+   "etiket": "I'll go off."
+  }
+ },
+ "sakatlik_asil": {
+  "metin": "Achilles. The doctor took a very long breath before speaking, and it wasn't a good sign.",
+  "sol": {
+   "etiket": "I'll have the surgery."
+  },
+  "sag": {
+   "etiket": "I'll go without surgery."
+  }
+ },
+ "sakatlik_bos_tesis": {
+  "metin": "The team is away and you're alone at the training ground. The physio didn't come in today either.",
+  "sol": {
+   "etiket": "I'll do it alone."
+  },
+  "sag": {
+   "etiket": "I'll skip today."
+  }
+ },
+ "sakatlik_erken_donus": {
+  "metin": "The coach asked if you're ready. The doctor stands behind him and shakes his head slightly.",
+  "sol": {
+   "etiket": "I'm not ready."
+  },
+  "sag": {
+   "etiket": "I'm ready."
+  }
+ },
+ "sakatlik_ayak_taragi": {
+  "metin": "Broken metatarsal. Six weeks in plaster, and in six weeks you won't be who you are today.",
+  "sol": {
+   "etiket": "I'll train my upper body."
+  },
+  "sag": {
+   "etiket": "I'll rest completely."
+  }
+ },
+ "zirve_lig_sampiyonlugu": {
+  "metin": "The title decider. Your injury hasn't fully healed, but the coach built the team around you.",
+  "sol": {
+   "etiket": "I'll sit this one out."
+  },
+  "sag": {
+   "etiket": "I'm on the pitch."
+  }
+ },
+ "zirve_avrupa_finali": {
+  "metin": "The European final. The coach put you in the squad, but you've had a fever for two days and only the doctor knows.",
+  "sol": {
+   "etiket": "I'll listen to the doctor."
+  },
+  "sag": {
+   "etiket": "I'll play.",
+   "sonuclar": [
+    "The cup in extra time. Nobody asked about your fever, and you didn't say.",
+    "It went to penalties, and when your turn came your legs wouldn't hold."
+   ]
+  }
+ },
+ "veda_alt_lig_sampiyonluk": {
+  "metin": "Title week in the lower league. Nobody's broadcasting the match, but the stand is full and the band has come.",
+  "sol": {
+   "etiket": "Let the young ones play.",
+   "sonuc_metni": "The youngsters won. They handed you the cup, and you gave it to the youngest."
+  },
+  "sag": {
+   "etiket": "One last time, me."
+  }
+ },
+ "direnc_ara_transfer": {
+  "metin": "Mid-season break. Your agent knows you won't play for six months and is calling clubs without telling you.",
+  "sol": {
+   "etiket": "I'll finish here."
+  },
+  "sag": {
+   "etiket": "Let's see."
+  }
+ },
+ "veda_ucuncu_lig": {
+  "metin": "You're out of the squad at the start of the season. A third-division club is calling, and says your name right.",
+  "sol": {
+   "etiket": "I'll wait."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "direnc_sadakat_finali": {
+  "metin": "Fifteen years at the same club, and in the final squad you're the oldest name. They gave you the armband.",
+  "sol": {
+   "etiket": "I'll give it to a youngster."
+  },
+  "sag": {
+   "etiket": "I'll wear it."
+  }
+ },
+ "veda_sadakat_kupasi": {
+  "metin": "You're in the cup semi-final. The coach said “we start with you”, without asking.",
+  "sol": {
+   "etiket": "I'm fine on the bench."
+  },
+  "sag": {
+   "etiket": "I'll start."
+  }
+ },
+ "sokak_imza_sonuc": {
+  "metin": "The man your uncle knew has vanished. The paper you signed is in someone else's hands now.",
+  "sol": {
+   "etiket": "I'll tell Dad."
+  },
+  "sag": {
+   "etiket": "I'll tell no one."
+  }
+ },
+ "altyapi_okul_sonuc": {
+  "metin": "Your classmates are talking about graduation. You've just come from training.",
+  "sol": {
+   "etiket": "I chose my path."
+  },
+  "sag": {
+   "etiket": "I'll finish by correspondence."
+  }
+ },
+ "esik_yurtdisi_uyum": {
+  "metin": "Three months here and nobody in the dressing room talks to you. Language class is in the evenings.",
+  "sol": {
+   "etiket": "I'll go to class."
+  },
+  "sag": {
+   "etiket": "We'll talk on the pitch."
+  }
+ },
+ "esik_maas_sonuc": {
+  "metin": "Your father keeps it short on the phone now. Your mother cuts in and asks about the weather.",
+  "sol": {
+   "etiket": "I'll go home."
+  },
+  "sag": {
+   "etiket": "I'm busy."
+  }
+ },
+ "zirve_fotograf_sonuc": {
+  "metin": "A newspaper has the photo. Your agent named the figure and is waiting for your answer.",
+  "sol": {
+   "etiket": "I won't pay."
+  },
+  "sag": {
+   "etiket": "Pay them."
+  }
+ },
+ "zirve_fifa_sonuc": {
+  "metin": "FIFA found against the club. Your money will be paid, but today the chairman dropped three players.",
+  "sol": {
+   "etiket": "I won't keep quiet."
+  },
+  "sag": {
+   "etiket": "I'll back down."
+  }
+ },
+ "zirve_igne_sonuc": {
+  "metin": "Same knee, same needle, third time. This time the doctor didn't look at you as he wrote the prescription.",
+  "sol": {
+   "etiket": "I'm stopping."
+  },
+  "sag": {
+   "etiket": "Carry on."
+  }
+ },
+ "direnc_rehab_sonuc": {
+  "metin": "Last week of rehab. You passed the tests, but on the treadmill you stopped at the twentieth minute.",
+  "sol": {
+   "etiket": "One more month."
+  },
+  "sag": {
+   "etiket": "Put me in the squad."
+  }
+ },
+ "direnc_korfez_sonuc": {
+  "metin": "The facilities are magnificent, the pitch empty. On match day there are four hundred in the stands and three know you.",
+  "sol": {
+   "etiket": "I'll terminate my contract."
+  },
+  "sag": {
+   "etiket": "I'll take the money."
+  }
+ },
+ "esik_borc_sonuc": {
+  "metin": "Your agent has agreed a deal with a club. He didn't ask you, and he's already talking about his commission.",
+  "sol": {
+   "etiket": "I won't sign."
+  },
+  "sag": {
+   "etiket": "Fine."
+  }
+ },
+ "altyapi_ceza_sonuc": {
+  "metin": "Three-match ban. Reading the squad, the coach skipped your name and no one was surprised.",
+  "sol": {
+   "etiket": "I'm sorry."
+  },
+  "sag": {
+   "etiket": "This is unfair."
+  }
+ },
+ "zirve_iliski_sonuc": {
+  "metin": "Back from the away trip, nobody's home. A note on the table, and in it not anger but exhaustion.",
+  "sol": {
+   "etiket": "We'll talk."
+  },
+  "sag": {
+   "etiket": "Match tomorrow."
+  }
+ },
+ "sokak_ilk_turnuva": {
+  "metin": "Neighbourhood tournament. The cup is plastic, but the district paper is coming to take photos.",
+  "sol": {
+   "etiket": "I'll go in goal."
+  },
+  "sag": {
+   "etiket": "I'll step up front.",
+   "sonuclar": [
+    "Three goals. The paper spelled your name wrong, but you were in the photo.",
+    "You played well and someone else lifted the cup.",
+    "You could do nothing in the final. Your brother clapped your shoulder and didn't speak."
+   ]
+  }
+ },
+ "esik_debut": {
+  "metin": "The coach told you to warm up. Twelve minutes left and the score is level.",
+  "sol": {
+   "etiket": "I won't hold the ball."
+  },
+  "sag": {
+   "etiket": "I'll run the game.",
+   "sonuclar": [
+    "Assist in the last minute. The coach shook your hand on the way off and held it two seconds longer.",
+    "You ran for twelve minutes. Neither good nor bad, you just ran.",
+    "The ball you lost ended in a goal. The coach said nothing, which was the worst of it."
+   ]
+  }
+ },
+ "zirve_transfer_pazarligi": {
+  "metin": "A figure was named at the negotiating table and your agent wants you to walk out. The club waits.",
+  "sol": {
+   "etiket": "I'll sign."
+  },
+  "sag": {
+   "etiket": "I'll walk out.",
+   "sonuclar": [
+    "The next day they doubled the figure.",
+    "They came back with the same figure, and you lost two weeks.",
+    "They agreed a deal with another player. Your agent isn't answering his phone."
+   ]
+  }
+ },
+ "zirve_milli_final": {
+  "metin": "You're in the national team's final and the coach named you captain. Your club never wanted you to play it.",
+  "sol": {
+   "etiket": "I'll report my injury."
+  },
+  "sag": {
+   "etiket": "I'll play.",
+   "sonuclar": [
+    "The cup. On the flight home nobody slept.",
+    "You lost in extra time. You played well and nobody talked about it.",
+    "A muscle went in the forty-fifth minute. You came off at half-time."
+   ]
+  }
+ },
+ "direnc_geri_donus": {
+  "metin": "Eight months on, you're in the squad for the first time. The doctor said twenty minutes. The coach pretended not to hear.",
+  "sol": {
+   "etiket": "Twenty minutes."
+  },
+  "sag": {
+   "etiket": "Ninety minutes.",
+   "sonuclar": [
+    "Ninety minutes. The stand is on its feet and you never once thought about your knee.",
+    "You came off in the sixtieth minute. Walking off, which was good enough.",
+    "The same knee. The stretcher wasn't even waiting this time."
+   ]
+  }
+ },
+ "direnc_kaptanlik_oylama": {
+  "metin": "Captaincy vote. Eighteen in the dressing room, and six aren't speaking to you.",
+  "sol": {
+   "etiket": "I won't stand."
+  },
+  "sag": {
+   "etiket": "I'm standing.",
+   "sonuclar": [
+    "Eleven votes. Your hands didn't shake as you put on the armband.",
+    "Nine votes, one short. Nobody said the number, but everyone knows it.",
+    "Four votes. When you heard, you stayed at the ground and went home late."
+   ]
+  }
+ },
+ "veda_antrenorluk_sinavi": {
+  "metin": "Exam day. At the table across from you sits the man who once cut you from the list.",
+  "sol": {
+   "etiket": "I'll put it off."
+  },
+  "sag": {
+   "etiket": "I'll sit it.",
+   "sonuclar": [
+    "You passed. Shaking your hand, he said, “I was wrong to cut you.”",
+    "You stumbled in the oral. Next term, they said.",
+    "You left the hall early and nobody watched you go."
+   ]
+  }
+ },
+ "altyapi_oda_arkadasi": {
+  "metin": "Your roommate was cut and is packing his things. The coach didn't write your name on the list.",
+  "sol": {
+   "etiket": "I'll see him off."
+  },
+  "sag": {
+   "etiket": "I'll go down to the pitch."
+  }
+ },
+ "esik_oda_arkadasi": {
+  "metin": "At the training ground your roommate is on the phone until three. Double session tomorrow.",
+  "sol": {
+   "etiket": "I'll warn him."
+  },
+  "sag": {
+   "etiket": "I'll put in earphones."
+  }
+ },
+ "zirve_cocuk_sahasi": {
+  "metin": "A charity wants your name for a children's pitch. They offer nothing in return.",
+  "sol": {
+   "etiket": "My name is enough."
+  },
+  "sag": {
+   "etiket": "My agent can look at it."
+  }
+ },
+ "direnc_beslenme_disiplini": {
+  "metin": "After thirty, the same meal doesn't do the same thing. The doctor handed you the list a third time.",
+  "sol": {
+   "etiket": "I'll follow it."
+  },
+  "sag": {
+   "etiket": "Carry on as before."
+  }
+ },
+ "veda_forma_numarasi": {
+  "metin": "The club wants to retire your number. The ceremony is in May, and you're still playing.",
+  "sol": {
+   "etiket": "It's too early."
+  },
+  "sag": {
+   "etiket": "I'll accept."
+  }
+ },
+ "direnc_rakip_ilk_gun": {
+  "metin": "The new kid arrived today. They put him in the dressing room next to your locker.",
+  "sol": {
+   "etiket": "I'll say welcome."
+  },
+  "sag": {
+   "etiket": "I won't speak to him."
+  }
+ },
+ "direnc_rakip_taktik": {
+  "metin": "The coach is explaining your role to him at the board. You're both in the same room and nobody looks at you.",
+  "sol": {
+   "etiket": "I'll explain it too."
+  },
+  "sag": {
+   "etiket": "I'll interrupt the meeting."
+  }
+ },
+ "direnc_rakip_roportaj": {
+  "metin": "In the interview he called you “abi”. He meant well, and that's exactly why it hurt.",
+  "sol": {
+   "etiket": "I'll laugh it off."
+  },
+  "sag": {
+   "etiket": "I'll show him on the pitch."
+  }
+ },
+ "direnc_rakip_sakatlandi": {
+  "metin": "He's injured and the place is yours again. When you walked in, he tried to stand on his crutches.",
+  "sol": {
+   "etiket": "I'll sit him down and talk."
+  },
+  "sag": {
+   "etiket": "I'll go out on the pitch."
+  }
+ },
+ "direnc_rakip_menajer": {
+  "metin": "He's your agent's new client. You heard it not from him, but in the club canteen.",
+  "sol": {
+   "etiket": "I'll call my agent."
+  },
+  "sag": {
+   "etiket": "I'll keep quiet."
+  }
+ },
+ "direnc_rakip_ceza_sahasi": {
+  "metin": "A training match, you against him. Nobody's in the stands, but you both know it.",
+  "sol": {
+   "etiket": "I'll ease off."
+  },
+  "sag": {
+   "etiket": "I'll go all the way.",
+   "sonuclar": [
+    "You got past him. The coach forgot to blow the whistle.",
+    "You couldn't catch him. Nobody said anything, and that was the worst of it."
+   ]
+  }
+ },
+ "veda_rakip_bandi": {
+  "metin": "The coach wants to give him the armband and asks what you think first. The question is real.",
+  "sol": {
+   "etiket": "He's not ready."
+  },
+  "sag": {
+   "etiket": "I'll put it on his arm."
+  }
+ },
+ "veda_rakip_son_mac": {
+  "metin": "He's on the pitch for your last match too. He came over in the tunnel and didn't know what to say.",
+  "sol": {
+   "etiket": "I'll hug him."
+  },
+  "sag": {
+   "etiket": "We'll talk on the pitch."
+  }
+ },
+ "zirve_es_tasinma": {
+  "metin": "The transfer is to another city. Her job is here, and for the first time it wasn't you who asked, she told you.",
+  "sol": {
+   "etiket": "I'll stay here."
+  },
+  "sag": {
+   "etiket": "We'll manage from afar."
+  }
+ },
+ "zirve_es_dugun": {
+  "metin": "The hall is free in June. Cup week is in June too, and nobody asked you before setting the calendar.",
+  "sol": {
+   "etiket": "We'll change the date."
+  },
+  "sag": {
+   "etiket": "Let it be in June."
+  }
+ },
+ "zirve_es_magazin": {
+  "metin": "They printed her photo too. She didn't pick up this morning, and she won't tonight.",
+  "sol": {
+   "etiket": "I'll make a statement."
+  },
+  "sag": {
+   "etiket": "I'll stay out of it."
+  }
+ },
+ "direnc_es_yorgunluk": {
+  "metin": "You sleep with an ice pack at night. She says nothing, but in the morning she clears it away herself.",
+  "sol": {
+   "etiket": "I'll say I'm fine."
+  },
+  "sag": {
+   "etiket": "I'll ease the load."
+  }
+ },
+ "direnc_es_okul": {
+  "metin": "School registration is in September, and nobody knows which city you'll be in then, you included.",
+  "sol": {
+   "etiket": "Register them."
+  },
+  "sag": {
+   "etiket": "Let's wait."
+  }
+ },
+ "veda_es_sonrasi": {
+  "metin": "She asked what we'll do after. She wasn't angry, she genuinely wanted to know, and you had no answer.",
+  "sol": {
+   "etiket": "I haven't thought."
+  },
+  "sag": {
+   "etiket": "Let's look together."
+  }
+ },
+ "veda_es_valiz": {
+  "metin": "The sixteenth move. She didn't unpack the suitcases this time. They stand closed in the hall.",
+  "sol": {
+   "etiket": "I'll unpack."
+  },
+  "sag": {
+   "etiket": "It'll get done tomorrow."
+  }
+ },
+ "sokak_anne_mac_gunu": {
+  "metin": "Mum isn't coming to the match. She's afraid of losing you in the crowd and won't say so.",
+  "sol": {
+   "etiket": "I won't push."
+  },
+  "sag": {
+   "etiket": "I'll insist she comes."
+  }
+ },
+ "altyapi_anne_ziyaret": {
+  "metin": "Mum has brought food to the boarding house. She's waiting at the door and your friends are watching from the window.",
+  "sol": {
+   "etiket": "I'll go down."
+  },
+  "sag": {
+   "etiket": "I'll tell her later."
+  }
+ },
+ "esik_anne_ilk_mac": {
+  "metin": "Your first professional match. Your mother chose to listen on the radio at home instead of coming to the stands.",
+  "sol": {
+   "etiket": "I'll send a ticket."
+  },
+  "sag": {
+   "etiket": "Let her listen."
+  }
+ },
+ "zirve_anne_hastane": {
+  "metin": "Your mother is in hospital and they told you three days later. Tomorrow the away flight leaves.",
+  "sol": {
+   "etiket": "I'll board the plane."
+  },
+  "sag": {
+   "etiket": "I'll go to the hospital."
+  }
+ },
+ "zirve_yanlis_alinti": {
+  "metin": "A sentence you never said, in quotation marks, in the headline. The journalist says he has a recording but won't play it.",
+  "sol": {
+   "etiket": "I'll demand a retraction."
+  },
+  "sag": {
+   "etiket": "I won't confirm it."
+  }
+ },
+ "zirve_ozel_hayat": {
+  "metin": "On the show they'll ask about your private life. The presenter warned you in advance, thinking it a favour.",
+  "sol": {
+   "etiket": "I won't go on."
+  },
+  "sag": {
+   "etiket": "I'll talk."
+  }
+ },
+ "direnc_belgesel": {
+  "metin": "They want to make a documentary about your career. The camera will film the last two seasons too.",
+  "sol": {
+   "etiket": "Not now."
+  },
+  "sag": {
+   "etiket": "Let them film."
+  }
+ },
+ "direnc_eski_roportaj": {
+  "metin": "A promise from ten years ago is doing the rounds. You said you'd end at one club. You were young.",
+  "sol": {
+   "etiket": "I stand by my word."
+  },
+  "sag": {
+   "etiket": "Circumstances changed."
+  }
+ },
+ "veda_kitap_teklifi": {
+  "metin": "They want to publish your book. The only chapter they care about is the true story of that transfer.",
+  "sol": {
+   "etiket": "I won't tell it."
+  },
+  "sag": {
+   "etiket": "I'll tell it."
+  }
+ },
+ "sokak_camur_saha": {
+  "metin": "The pitch is knee-deep in mud. The older boys say we won't play today, but nobody goes home.",
+  "sol": {
+   "etiket": "I'm in."
+  },
+  "sag": {
+   "etiket": "We'll play tomorrow."
+  }
+ },
+ "sokak_ayakkabi_ip": {
+  "metin": "Mum is going next door to watch the match recording. You think she's ashamed, but your TV is broken.",
+  "sol": {
+   "etiket": "I'll tell her not to go."
+  },
+  "sag": {
+   "etiket": "We'll go together."
+  }
+ },
+ "sokak_kaleci_yok": {
+  "metin": "The keeper didn't show. The older boys are looking at you, the smallest one on the pitch.",
+  "sol": {
+   "etiket": "I'll go in goal.",
+   "sonuc_metni": "You let in four and saved one. Walking home, the older boys talked about that one."
+  },
+  "sag": {
+   "etiket": "I'll play up front.",
+   "sonuc_metni": "Someone else went in goal, grumbling. You scored twice and nobody cheered."
+  }
+ },
+ "sokak_okul_takimi": {
+  "metin": "The PE teacher has put your name on the list. The school team meets on Saturday morning.",
+  "sol": {
+   "etiket": "I'll go."
+  },
+  "sag": {
+   "etiket": "I'll play round here."
+  }
+ },
+ "sokak_faul_kavgasi": {
+  "metin": "The argument over a foul turned into a fight. One of the older boys pulled you behind him by the arm.",
+  "sol": {
+   "etiket": "I'll back off."
+  },
+  "sag": {
+   "etiket": "I'll raise my voice.",
+   "sonuc_metni": "You shouted and someone shoved you. Your shirt tore, but the older boys took you in with them."
+  }
+ },
+ "sokak_komsu_cami": {
+  "metin": "The ball went through the neighbour's window. Mum paid for it and didn't say a word to you.",
+  "sol": {
+   "etiket": "I'll pay from my pocket money."
+  },
+  "sag": {
+   "etiket": "I'll say nothing."
+  }
+ },
+ "sokak_bisiklet_satildi": {
+  "metin": "Dad has decided to sell your bike. He'll buy you boots with the money.",
+  "sol": {
+   "etiket": "I accept."
+  },
+  "sag": {
+   "etiket": "Keep the bike."
+  }
+ },
+ "sokak_koyde_yaz": {
+  "metin": "You'll spend the whole summer in the village. No pitch there, but your grandfather will put you to work in the field.",
+  "sol": {
+   "etiket": "I'll go."
+  },
+  "sag": {
+   "etiket": "I'll say I'm staying."
+  }
+ },
+ "sokak_top_patladi": {
+  "metin": "There was only one ball and it burst. The older boys are collecting money for a new one and want some from you.",
+  "sol": {
+   "etiket": "I'll chip in."
+  },
+  "sag": {
+   "etiket": "I'll say I have none."
+  }
+ },
+ "sokak_duvardaki_baba": {
+  "metin": "Dad came to watch you play for the first time. Not on the touchline, but sitting on the far wall.",
+  "sol": {
+   "etiket": "I won't look at him."
+  },
+  "sag": {
+   "etiket": "I'll show off."
+  }
+ },
+ "altyapi_forma_numarasi": {
+  "metin": "The coach wrote the free numbers on the board. Fifteen kids are watching him and you're at the back.",
+  "sol": {
+   "etiket": "I'll take what's left."
+  },
+  "sag": {
+   "etiket": "I want number ten."
+  }
+ },
+ "altyapi_boy_uzamasi": {
+  "metin": "You grew eight centimetres in one summer. Your feet no longer know where they're stepping.",
+  "sol": {
+   "etiket": "I'll slow down."
+  },
+  "sag": {
+   "etiket": "I'll keep the same pace."
+  }
+ },
+ "altyapi_otobus_arka": {
+  "metin": "The back seats of the bus belong to the older ones. One of them didn't come today and his seat is empty.",
+  "sol": {
+   "etiket": "I'll sit at the front."
+  },
+  "sag": {
+   "etiket": "I'll move to the back."
+  }
+ },
+ "altyapi_yagmurlu_idman": {
+  "metin": "The rain hasn't let up and training is cancelled. The gate is open, the pitch is empty.",
+  "sol": {
+   "etiket": "I'll go home."
+  },
+  "sag": {
+   "etiket": "I'll train alone."
+  }
+ },
+ "altyapi_zarf_yarisi": {
+  "metin": "Mum left the envelope on the table. There's half of last month's in it.",
+  "sol": {
+   "etiket": "I'll manage."
+  },
+  "sag": {
+   "etiket": "I'll find a side job."
+  }
+ },
+ "altyapi_rakip_dustu": {
+  "metin": "The boy in your position fell in training and couldn't get up. You're the only one who went to him.",
+  "sol": {
+   "etiket": "I'll help him off."
+  },
+  "sag": {
+   "etiket": "I'll stay in training."
+  }
+ },
+ "altyapi_dershane_kaydi": {
+  "metin": "Dad has enrolled you at the cram school. The lessons fall at training time.",
+  "sol": {
+   "etiket": "I'll go to class."
+  },
+  "sag": {
+   "etiket": "I'll choose training."
+  }
+ },
+ "altyapi_calim_videosu": {
+  "metin": "A video of your dribble that someone filmed has gone beyond the neighbourhood. Everyone in the comments knows your name.",
+  "sol": {
+   "etiket": "I'll close my account."
+  },
+  "sag": {
+   "etiket": "I'll film more."
+  }
+ },
+ "altyapi_tarti": {
+  "metin": "The scale showed three kilos more than the doctor expected. You both know why.",
+  "sol": {
+   "etiket": "I'll stick to the programme."
+  },
+  "sag": {
+   "etiket": "I'm fine like this."
+  }
+ },
+ "altyapi_genc_kaptanlik": {
+  "metin": "The coach held the armband out to you. There are boys two years older in the team and all of them are watching.",
+  "sol": {
+   "etiket": "Let someone else wear it."
+  },
+  "sag": {
+   "etiket": "I'll wear it."
+  }
+ },
+ "altyapi_baba_kenarda": {
+  "metin": "Dad argued with the coach on the touchline. The whole team heard and you were left standing on the pitch.",
+  "sol": {
+   "etiket": "I'll step in."
+  },
+  "sag": {
+   "etiket": "I'll keep playing."
+  }
+ },
+ "altyapi_gece_isigi": {
+  "metin": "Mum found your light on at two in the morning. The shuttle comes at six.",
+  "sol": {
+   "etiket": "I'll put the phone down."
+  },
+  "sag": {
+   "etiket": "A bit more."
+  }
+ },
+ "zirve_eski_kulup_maci": {
+  "metin": "You came out to warm up and the stand opposite is your old stand. They still know your name, but the tone has changed.",
+  "sol": {
+   "etiket": "I'll play it quiet."
+  },
+  "sag": {
+   "etiket": "If I score, I celebrate.",
+   "sonuclar": [
+    "You scored and raised both hands. That stand will never say your name fondly again.",
+    "Ninety minutes without seeing the ball. The stand expected it and got what it expected."
+   ]
+  }
+ },
+ "zirve_eski_hoca_konustu": {
+  "metin": "Your old coach spoke on a show. Without naming you, he said those who leave come back.",
+  "sol": {
+   "etiket": "I won't reply."
+  },
+  "sag": {
+   "etiket": "I'll speak too."
+  }
+ },
+ "zirve_eski_forma_zarfi": {
+  "metin": "Someone left an envelope in the dressing room. Inside, a photo of your old shirt and a single line of writing.",
+  "sol": {
+   "etiket": "I'll hang it in my locker."
+  },
+  "sag": {
+   "etiket": "I'll bin it."
+  }
+ },
+ "direnc_eski_kulup_donus": {
+  "metin": "Your old club called your agent. A third of your wages, and they say number ten shirt.",
+  "sol": {
+   "etiket": "I'll stay."
+  },
+  "sag": {
+   "etiket": "I'll go back."
+  }
+ },
+ "direnc_anne_eski_sehir": {
+  "metin": "Your mother is still in the old city. “I'm fine,” she says on the phone, but her voice hasn't been the same for three months.",
+  "sol": {
+   "etiket": "I'll get on a plane."
+  },
+  "sag": {
+   "etiket": "At the end of the season."
+  }
+ },
+ "direnc_gezgin_valiz": {
+  "metin": "You never fully unpacked your suitcase this year either. Your agent has already marked the next city on the list.",
+  "sol": {
+   "etiket": "I'll settle this time."
+  },
+  "sag": {
+   "etiket": "Let's see."
+  }
+ },
+ "veda_gezgin_defteri": {
+  "metin": "A journalist put a notebook on the table. The list of clubs you've played for didn't fit on one page.",
+  "sol": {
+   "etiket": "I'm proud."
+  },
+  "sag": {
+   "etiket": "I'd say I regret it."
+  }
+ },
+ "veda_gezgin_son_durak": {
+  "metin": "Your agent closed the file. The last club that would call you at this age has called, and is waiting for an answer.",
+  "sol": {
+   "etiket": "I'll finish here."
+  },
+  "sag": {
+   "etiket": "One more city."
+  }
+ },
+ "zirve_transfer_uyum": {
+  "metin": "Months have passed at the new club and the first pass still doesn't come to you. Today the captain sat down beside you.",
+  "sol": {
+   "etiket": "I'll wait."
+  },
+  "sag": {
+   "etiket": "I'll talk to him."
+  }
+ },
+ "altyapi_akademi_daveti": {
+  "metin": "The club's academy will take two. Reading the list, the coach stopped at your name and didn't go on.",
+  "sol": {
+   "etiket": "I'll stay here."
+  },
+  "sag": {
+   "etiket": "I'll try."
+  }
+ },
+ "altyapi_gazete_kupuru": {
+  "metin": "The coach took a folded clipping from his pocket. The district paper, three years ago, and you're in the photo.",
+  "sol": {
+   "etiket": "That boy is gone."
+  },
+  "sag": {
+   "etiket": "I'm still that boy."
+  }
+ },
+ "altyapi_gec_kalan": {
+  "metin": "The boy who went to the trial you skipped is now in the club's first eleven. The coach says you're a year late.",
+  "sol": {
+   "etiket": "It's not too late."
+  },
+  "sag": {
+   "etiket": "I accept it."
+  }
+ },
+ "altyapi_sert_uslup": {
+  "metin": "He floored you twice in training and he's laughing. The third time, the ball wasn't anywhere near.",
+  "sol": {
+   "etiket": "I'll get back in the game."
+  },
+  "sag": {
+   "etiket": "I'll do the same."
+  }
+ },
+ "altyapi_besin_takviyesi": {
+  "metin": "A friend pulled the tub out of your bag. The label is foreign and apparently everyone takes it.",
+  "sol": {
+   "etiket": "I'll give it back."
+  },
+  "sag": {
+   "etiket": "I'll try it."
+  }
+ },
+ "altyapi_takviye_sonuc": {
+  "metin": "Your blood results are in and the doctor didn't turn the screen to you. He asks what you took. You don't remember the tub.",
+  "sol": {
+   "etiket": "I'll say I don't know."
+  },
+  "sag": {
+   "etiket": "I'll tell him."
+  }
+ },
+ "esik_eski_kagit": {
+  "metin": "The paper you signed as a kid is on a lawyer's desk. He wants his cut, and the document is real.",
+  "sol": {
+   "etiket": "I'll pay, let it end."
+  },
+  "sag": {
+   "etiket": "I'll go to court.",
+   "sonuclar": [
+    "The paper was signed by a twelve-year-old. The judge finished it in two minutes.",
+    "The case ran two years and you lost. The lawyer's fees cost more than the cut."
+   ]
+  }
+ },
+ "esik_diploma": {
+  "metin": "Your mother mentions open high school. The exam is in May, and so is the end of your season.",
+  "sol": {
+   "etiket": "The season comes first."
+  },
+  "sag": {
+   "etiket": "I'll sit the exam."
+  }
+ },
+ "esik_ankara_pismanligi": {
+  "metin": "Your father still carries that bus ticket in his wallet. Never used, long expired.",
+  "sol": {
+   "etiket": "We never talk about it."
+  },
+  "sag": {
+   "etiket": "I want the ticket."
+  }
+ },
+ "esik_anne_barisma": {
+  "metin": "Your mother hasn't come to a match in two years. This week she asked about tickets for the first time, then changed the subject.",
+  "sol": {
+   "etiket": "I'll reserve a ticket."
+  },
+  "sag": {
+   "etiket": "At the end of the season."
+  }
+ },
+ "esik_vergi_mektubu": {
+  "metin": "An official envelope arrived. When you signed your first contract, nobody told you about this figure.",
+  "sol": {
+   "etiket": "I'll leave it to the agent."
+  },
+  "sag": {
+   "etiket": "I'll sort it myself."
+  }
+ },
+ "esik_ilk_araba": {
+  "metin": "Everyone in the team has a car. You didn't ask how the dealership found your name when they called.",
+  "sol": {
+   "etiket": "I'll take the shuttle."
+  },
+  "sag": {
+   "etiket": "I'll sign."
+  }
+ },
+ "esik_araba_sonuc": {
+  "metin": "The instalments come before your wage. Your agent says let's extend a year, same amount.",
+  "sol": {
+   "etiket": "I'll sell it."
+  },
+  "sag": {
+   "etiket": "I'll extend."
+  }
+ },
+ "esik_forma_satisi": {
+  "metin": "A shirt with your number hangs in the shop. The club didn't see fit to tell you.",
+  "sol": {
+   "etiket": "I'll ask."
+  },
+  "sag": {
+   "etiket": "I'm proud."
+  }
+ },
+ "esik_teknik_direktor_gitti": {
+  "metin": "The coach who trusted you was sacked. The new one spoke at the first session without looking at the name list.",
+  "sol": {
+   "etiket": "I'll explain myself."
+  },
+  "sag": {
+   "etiket": "I'll show him on the pitch."
+  }
+ },
+ "zirve_baskan_locasi": {
+  "metin": "The chairman invited you to the box. The camera is pointed right at it, and you both know it.",
+  "sol": {
+   "etiket": "I'll go to the dressing room."
+  },
+  "sag": {
+   "etiket": "I'll sit with him."
+  }
+ },
+ "direnc_baskan_dustu": {
+  "metin": "The other list won the election. The new board is calling the old chairman's signings one by one.",
+  "sol": {
+   "etiket": "I'll defend my contract."
+  },
+  "sag": {
+   "etiket": "I'll leave myself."
+  }
+ },
+ "zirve_kadro_disi_tehdit": {
+  "metin": "The coach read the list and your name isn't on it. You ask why. Upstairs, he says, and looks away.",
+  "sol": {
+   "etiket": "I'll wait."
+  },
+  "sag": {
+   "etiket": "I'll talk to the press."
+  }
+ },
+ "direnc_baskan_intikami": {
+  "metin": "Three clubs wanted you, and all three backed out within a week. Your agent keeps his calls short.",
+  "sol": {
+   "etiket": "I'll apologise."
+  },
+  "sag": {
+   "etiket": "I'll go to a lower league."
+  }
+ },
+ "zirve_komisyon_davasi": {
+  "metin": "That man from your childhood has turned up and wants a cut of your transfer. He has a signed paper.",
+  "sol": {
+   "etiket": "I'll settle."
+  },
+  "sag": {
+   "etiket": "I'll refuse."
+  }
+ },
+ "zirve_menajer_kesintisi": {
+  "metin": "In the new contract your agent's share has doubled. He forgot to mention it when he had you sign.",
+  "sol": {
+   "etiket": "I'll accept it."
+  },
+  "sag": {
+   "etiket": "I'll hold him to account."
+  }
+ },
+ "direnc_borc_kapandi": {
+  "metin": "You made the last payment and the man held out his hand. First time in ten years he's come without asking for anything.",
+  "sol": {
+   "etiket": "I won't shake it."
+  },
+  "sag": {
+   "etiket": "I'll shake it."
+  }
+ },
+ "zirve_eski_menajer_dondu": {
+  "metin": "The agent you dropped is now a club's sporting director. He's sitting across from you at the transfer talks.",
+  "sol": {
+   "etiket": "I'll walk out."
+  },
+  "sag": {
+   "etiket": "We'll talk."
+  }
+ },
+ "zirve_kirmizi_gecmis": {
+  "metin": "A show has made a video of your fouls. From childhood to today, back to back, with music.",
+  "sol": {
+   "etiket": "I won't watch."
+  },
+  "sag": {
+   "etiket": "I'll share it."
+  }
+ },
+ "zirve_soyunma_odasi_kavgasi": {
+  "metin": "Two players went for each other at half-time. Everyone looks at you, because you're the one wearing the armband.",
+  "sol": {
+   "etiket": "I'll leave it to the coach.",
+   "sonuc_metni": "By the time the coach arrived they'd already been pulled apart. Nobody would look you in the face."
+  },
+  "sag": {
+   "etiket": "I'll step in.",
+   "sonuc_metni": "You stepped between them and took an elbow. Both came out for the second half."
+  }
+ },
+ "zirve_bahis_daveti": {
+  "metin": "A stranger found your number. He wants a single yellow card, and the figure isn't said over the phone.",
+  "sol": {
+   "etiket": "I'll block the number."
+  },
+  "sag": {
+   "etiket": "I'll listen."
+  }
+ },
+ "zirve_bahis_sonuc": {
+  "metin": "An investigation has opened and that match is on the list. The journalist isn't looking at you, but at phone records.",
+  "sol": {
+   "etiket": "I'll deny it."
+  },
+  "sag": {
+   "etiket": "I'll tell everything."
+  }
+ },
+ "zirve_tribun_pankarti": {
+  "metin": "Your own stand hung a banner aimed at you. It was right opposite you as you came out to warm up.",
+  "sol": {
+   "etiket": "I'll ignore it."
+  },
+  "sag": {
+   "etiket": "I'll go after the match."
+  }
+ },
+ "zirve_hakem_tartismasi": {
+  "metin": "A penalty not given in the ninetieth minute. The referee quickened his step to reach the tunnel before you.",
+  "sol": {
+   "etiket": "I'll let it go."
+  },
+  "sag": {
+   "etiket": "I'll go after him.",
+   "sonuclar": [
+    "Your words didn't show on camera. Next day every fan is talking about you.",
+    "Three matches banned, and a fine on top. The coach said nothing when he heard."
+   ]
+  }
+ },
+ "direnc_ayni_diz": {
+  "metin": "Same knee, same sound. The doctor looked at your face without even opening the scan, and you already knew.",
+  "sol": {
+   "etiket": "I'll have the operation."
+  },
+  "sag": {
+   "etiket": "I'll manage with injections."
+  }
+ },
+ "direnc_bandi_devret": {
+  "metin": "The new kid wins over the dressing room faster than you. The coach asked about the armband without asking.",
+  "sol": {
+   "etiket": "I won't give up the armband."
+  },
+  "sag": {
+   "etiket": "I'll give it to him."
+  }
+ },
+ "direnc_yatirim": {
+  "metin": "An old teammate offers a partnership. Big money, no contract, just a handshake.",
+  "sol": {
+   "etiket": "I won't go in."
+  },
+  "sag": {
+   "etiket": "I'll partner up."
+  }
+ },
+ "direnc_yatirim_sonuc": {
+  "metin": "Your partner isn't answering calls. The shop's shutter is down and the rent is three months overdue.",
+  "sol": {
+   "etiket": "I'll go after him."
+  },
+  "sag": {
+   "etiket": "I'll write it off."
+  }
+ },
+ "direnc_genclerin_alayi": {
+  "metin": "The young ones put on your old videos during warm-up. They're laughing, but one forgot to turn the sound down.",
+  "sol": {
+   "etiket": "I'll laugh too."
+  },
+  "sag": {
+   "etiket": "I'll answer on the pitch."
+  }
+ },
+ "direnc_tesis_cocuklari": {
+  "metin": "A kid from the academy waits for you after every session. The coach says tell him something, and you don't know what.",
+  "sol": {
+   "etiket": "I'll keep it short."
+  },
+  "sag": {
+   "etiket": "I'll stay half an hour."
+  }
+ },
+ "veda_korfez_donusu": {
+  "metin": "The question on the show: did you go there for the money? Everyone in the studio knows the answer.",
+  "sol": {
+   "etiket": "Yes, it was the money."
+  },
+  "sag": {
+   "etiket": "It was for football."
+  }
+ },
+ "veda_okul_pismanligi": {
+  "metin": "Your mother took a folder out of the box. Inside is a half-finished enrolment form, with no signature from you.",
+  "sol": {
+   "etiket": "It's too late now."
+  },
+  "sag": {
+   "etiket": "I'll finish it."
+  }
+ },
+ "veda_sakatlik_hikayesi": {
+  "metin": "They want you to tell the story of that injury. You've lost count of how often you've told it, but you still stand in the same place.",
+  "sol": {
+   "etiket": "I won't tell it."
+  },
+  "sag": {
+   "etiket": "I'll tell it all."
+  }
+ },
+ "veda_babanin_saati": {
+  "metin": "Your child came into the dressing room for the first time. He read the name on your locker and didn't know it was yours.",
+  "sol": {
+   "etiket": "I'll keep it short."
+  },
+  "sag": {
+   "etiket": "I'll take him onto the pitch."
+  }
+ },
+ "veda_muze_forma": {
+  "metin": "The club museum wants one of your shirts. The only one left, from your first match, kept at your mother's.",
+  "sol": {
+   "etiket": "Let me keep it."
+  },
+  "sag": {
+   "etiket": "I'll give it."
+  }
+ },
+ "veda_taraftar_korosu": {
+  "metin": "You're on the bench and the stand is chanting your name. The coach hears it but doesn't turn his head.",
+  "sol": {
+   "etiket": "I'll keep sitting."
+  },
+  "sag": {
+   "etiket": "I'll go and warm up."
+  }
+ },
+ "veda_genc_oyuncuya_yer": {
+  "metin": "The coach stopped while reading the squad. He wants to put the eighteen-year-old in your place, and he's asking.",
+  "sol": {
+   "etiket": "I'll give him my place.",
+   "sonuc_metni": "The kid scored in his first match. He ran to the bench, to you, not to the stands."
+  },
+  "sag": {
+   "etiket": "I'll play.",
+   "sonuc_metni": "You played, and weren't bad. The kid warmed up on the touchline the whole match."
+  }
+ },
+ "esik_ajans_ilgisi": {
+  "metin": "The agency of those men in the stands put you on their list. No contract, just an invitation for coffee.",
+  "sol": {
+   "etiket": "I won't go."
+  },
+  "sag": {
+   "etiket": "I'll go for coffee."
+  }
+ },
+ "zirve_yurtdisi_donus": {
+  "metin": "They ask why you came back. Not whether you failed to settle there, but why you came back.",
+  "sol": {
+   "etiket": "Home was here."
+  },
+  "sag": {
+   "etiket": "I couldn't settle."
+  }
+ },
+ "direnc_yabanci_lakabi": {
+  "metin": "In the dressing room they still call you by that country's name. Ten years on, and the joke isn't a joke any more.",
+  "sol": {
+   "etiket": "I'll laugh it off."
+  },
+  "sag": {
+   "etiket": "I'll say it once."
+  }
+ },
+ "esik_akademi_arkadasi": {
+  "metin": "You slept side by side in the academy dormitory. He quit, and now he's a guard at the training ground gate.",
+  "sol": {
+   "etiket": "I'll nod and walk past."
+  },
+  "sag": {
+   "etiket": "I'll stop and talk."
+  }
+ },
+ "sokak_mahalle_bahsi": {
+  "metin": "The older boys have bet against the next neighbourhood. They put the money down and wrote you into the side.",
+  "sol": {
+   "etiket": "I won't play."
+  },
+  "sag": {
+   "etiket": "I'll step on the pitch.",
+   "sonuclar": [
+    "You finished with two goals. The older boys counted part of their winnings into your palm.",
+    "You lost, and the boy who paid the money left without looking at you."
+   ]
+  }
+ },
+ "sokak_dedenin_topu": {
+  "metin": "Your grandfather brought the leather ball he played with as a boy. Heavy, hard, nothing like today's.",
+  "sol": {
+   "etiket": "I'll put it on the shelf."
+  },
+  "sag": {
+   "etiket": "I'll train with it."
+  }
+ },
+ "altyapi_ilk_deplasman": {
+  "metin": "Your first trip out of town. The bus leaves at night and nobody is going to sleep.",
+  "sol": {
+   "etiket": "I'll try to sleep."
+  },
+  "sag": {
+   "etiket": "I'll talk till morning."
+  }
+ },
+ "altyapi_kaleci_dostu": {
+  "metin": "Your keeper friend stays after training to let you practise penalties on him. He asks for nothing in return.",
+  "sol": {
+   "etiket": "That's enough for today."
+  },
+  "sag": {
+   "etiket": "A hundred more."
+  }
+ },
+ "altyapi_tribun_kufru": {
+  "metin": "The dads in the away stand are shouting at you. Mum is at a match for the first time and doesn't know what to say.",
+  "sol": {
+   "etiket": "I'll act like I can't hear."
+  },
+  "sag": {
+   "etiket": "I'll turn on them."
+  }
+ },
+ "esik_ilk_asist": {
+  "metin": "The captain is free and the goal is open. You're free too, and this is your first season.",
+  "sol": {
+   "etiket": "I'll pass.",
+   "sonuc_metni": "The captain rolled it into the empty net. Celebrating, he pointed at you."
+  },
+  "sag": {
+   "etiket": "I'll shoot.",
+   "sonuclar": [
+    "It went in. The captain came and shook your hand, but his eyes weren't smiling.",
+    "The keeper saved with his foot. The captain spread his arms and just stood there."
+   ]
+  }
+ },
+ "esik_yemekhane_tartisma": {
+  "metin": "In the canteen the doctor checks your plate. The next table laughs, and you're in the middle.",
+  "sol": {
+   "etiket": "I'll change the plate."
+  },
+  "sag": {
+   "etiket": "I'll eat like this."
+  }
+ },
+ "esik_yedek_kaleci": {
+  "metin": "The reserve keeper hasn't played in five years and is always first to finish warming up. He wants to tell you something.",
+  "sol": {
+   "etiket": "I won't listen."
+  },
+  "sag": {
+   "etiket": "I'll sit."
+  }
+ },
+ "zirve_cocuk_hastanesi": {
+  "metin": "The club arranged a visit and the cameras wait at the door. One of the children isn't asking about the cameras.",
+  "sol": {
+   "etiket": "I'll go in with cameras."
+  },
+  "sag": {
+   "etiket": "I'll leave the cameras."
+  }
+ },
+ "zirve_forma_sponsoru": {
+  "metin": "A brand is extending a three-year deal. One condition: you show that logo after every win.",
+  "sol": {
+   "etiket": "I won't sign."
+  },
+  "sag": {
+   "etiket": "I'll sign."
+  }
+ },
+ "zirve_milli_mars": {
+  "metin": "The anthem plays and the camera holds on your face. You think of your talk with your mother this morning, and your eyes well up.",
+  "sol": {
+   "etiket": "I'll turn my head."
+  },
+  "sag": {
+   "etiket": "I'll look at the camera."
+  }
+ },
+ "zirve_kiralik_genc": {
+  "metin": "A kid on loan has arrived in your position. In the first training session the coach put him next to you.",
+  "sol": {
+   "etiket": "I'll teach him."
+  },
+  "sag": {
+   "etiket": "I'll keep my distance."
+  }
+ },
+ "zirve_uykusuzluk": {
+  "metin": "For three weeks you haven't slept on match nights. The doctor held out a box and repeated the dose twice.",
+  "sol": {
+   "etiket": "I won't take the box."
+  },
+  "sag": {
+   "etiket": "I'll use them."
+  }
+ },
+ "zirve_uyku_sonuc": {
+  "metin": "The box is empty and you haven't slept in two days. This time the doctor asks questions before renewing the prescription.",
+  "sol": {
+   "etiket": "I'll stop."
+  },
+  "sag": {
+   "etiket": "I'll find them elsewhere."
+  }
+ },
+ "zirve_kaleci_hatasi": {
+  "metin": "The keeper fumbled it in the last minute and you lost. After the match the microphone went to you first.",
+  "sol": {
+   "etiket": "The team lost, I'll say."
+  },
+  "sag": {
+   "etiket": "Everyone saw it."
+  }
+ },
+ "direnc_dizlik": {
+  "metin": "The doctor suggested a knee brace. If you wear it everyone will see, if you don't, you'll be the one who knows.",
+  "sol": {
+   "etiket": "I'll wear it."
+  },
+  "sag": {
+   "etiket": "I won't."
+  }
+ },
+ "direnc_eski_hoca_dostu": {
+  "metin": "The man who coached you at the academy now runs the opposing team. He's waiting in the tunnel before the match.",
+  "sol": {
+   "etiket": "I'll hug him."
+  },
+  "sag": {
+   "etiket": "After the match."
+  }
+ },
+ "direnc_ikinci_kaptan": {
+  "metin": "The captain's injured and they're handing you the armband, as the most senior. Two months, maybe less.",
+  "sol": {
+   "etiket": "Let a youngster have it."
+  },
+  "sag": {
+   "etiket": "I'll wear it."
+  }
+ },
+ "veda_son_idman": {
+  "metin": "Last session of the season, and the coach didn't ask whether you're staying. Everyone's gone, the door's open.",
+  "sol": {
+   "etiket": "I'll leave too."
+  },
+  "sag": {
+   "etiket": "I'll stay a little longer."
+  }
+ },
+ "veda_emeklilik_maasi": {
+  "metin": "An insurance adviser came. Sign today and after forty a sum will land every month.",
+  "sol": {
+   "etiket": "I won't sign."
+  },
+  "sag": {
+   "etiket": "I'll sign."
+  }
+ },
+ "veda_eski_arkadas": {
+  "metin": "The boy you started at the academy with is in the stands today, with a ticket. He saw you and didn't wave.",
+  "sol": {
+   "etiket": "I'll pretend I didn't see."
+  },
+  "sag": {
+   "etiket": "I'll go over."
+  }
+ },
+ "veda_genclik_kampi": {
+  "metin": "They want to open a summer camp in your name. You'd only be at the opening, they'd do the rest.",
+  "sol": {
+   "etiket": "I won't lend my name."
+  },
+  "sag": {
+   "etiket": "I'll accept."
+  }
+ },
+ "sakatlik_diz_baglari": {
+  "metin": "Your knee ligaments are strained. The doctor says six weeks and doesn't look at you saying it.",
+  "sol": {
+   "etiket": "I'll wait six weeks."
+  },
+  "sag": {
+   "etiket": "I'll be back in three.",
+   "sonuclar": [
+    "The knee held. The doctor said nothing, but he stands at the edge of every session.",
+    "In the second week it went in the same place. This time it isn't six weeks."
+   ]
+  }
+ },
+ "sakatlik_burun_kirigi": {
+  "metin": "Your nose is broken and the bleeding won't stop. You can play in a mask, but you're breathing at half capacity.",
+  "sol": {
+   "etiket": "I'll wear the mask."
+  },
+  "sag": {
+   "etiket": "I'll wait two weeks."
+  }
+ },
+ "sakatlik_gece_agrisi": {
+  "metin": "The pain comes at night and passes by morning. You haven't told the doctor, because if you do he'll put you on the list.",
+  "sol": {
+   "etiket": "I'll tell him."
+  },
+  "sag": {
+   "etiket": "I'll keep it to myself."
+  }
+ },
+ "sakatlik_mr_kuyrugu": {
+  "metin": "At the state hospital the queue is three weeks. Privately it's today, and your agent named the price.",
+  "sol": {
+   "etiket": "I'll wait my turn."
+  },
+  "sag": {
+   "etiket": "I'll have it done today."
+  }
+ },
+ "sakatlik_kaburga": {
+  "metin": "Cracked rib. Breathing hurts and laughing hurts more. You haven't told anyone.",
+  "sol": {
+   "etiket": "I'll drop out of the squad."
+  },
+  "sag": {
+   "etiket": "I'll take painkillers."
+  }
+ },
+ "sakatlik_fizyoterapist_kavgasi": {
+  "metin": "The physio wants you to change the programme. The club doctor says the opposite, and both of them are looking at you.",
+  "sol": {
+   "etiket": "I'll listen to the doctor."
+  },
+  "sag": {
+   "etiket": "I'll listen to the physio."
+  }
+ },
+ "sakatlik_altyapi_omuriligi": {
+  "metin": "Your back has hurt for two months. Mum wants to take you to the doctor, you're counting down to trials week.",
+  "sol": {
+   "etiket": "I'll see the doctor."
+  },
+  "sag": {
+   "etiket": "I'll go to the trials."
+  }
+ },
+ "sakatlik_topuk_dikeni": {
+  "metin": "Every morning the first step is the worst. It wears off by noon, and you've started to count it as normal.",
+  "sol": {
+   "etiket": "I'll start treatment."
+  },
+  "sag": {
+   "etiket": "I'll get used to it."
+  }
+ },
+ "sakatlik_kart_gorme_riski": {
+  "metin": "The tackle you made injured went badly. The opponent is on the ground and the referee is walking towards you.",
+  "sol": {
+   "etiket": "I'll raise my hand."
+  },
+  "sag": {
+   "etiket": "I'll protest.",
+   "sonuclar": [
+    "The referee put the card back in his pocket. The opponent got up and said nothing to you.",
+    "Red. Walking to the dressing room, you hear your own stand."
+   ]
+  }
+ },
+ "sakatlik_kulup_doktoru_degisti": {
+  "metin": "The new doctor hasn't read your file. He asks the same questions and you give the same answers a fourth time.",
+  "sol": {
+   "etiket": "I'll start from the top."
+  },
+  "sag": {
+   "etiket": "I'll do what I know."
+  }
+ },
+ "sakatlik_sosyal_medya_teshis": {
+  "metin": "A page wrote what your injury is before the club announced it. The figure is right, and so is the time out.",
+  "sol": {
+   "etiket": "I'll stay quiet."
+  },
+  "sag": {
+   "etiket": "I'll announce it myself."
+  }
+ },
+ "sakatlik_ameliyat_ikinci_gorus": {
+  "metin": "The club's doctor says surgery. The man abroad says no need. Both are sure.",
+  "sol": {
+   "etiket": "I'll have the surgery."
+  },
+  "sag": {
+   "etiket": "I'll take the second opinion."
+  }
+ },
+ "sakatlik_tribun_islik": {
+  "metin": "They think you're faking it. When you came out to warm up, your own stand whistled.",
+  "sol": {
+   "etiket": "I'll go back to the bench."
+  },
+  "sag": {
+   "etiket": "I'll keep warming up."
+  }
+ },
+ "sokak_ilce_karmasi": {
+  "metin": "The district team wants you. Dad worked out the bus fare twice on the table and it didn't add up either time.",
+  "sol": {
+   "etiket": "I needn't go."
+  },
+  "sag": {
+   "etiket": "I'll find a way."
+  }
+ },
+ "sokak_bitmeyen_nefes": {
+  "metin": "Everyone has sat down at the side, you're still running. Mum waits at the end of the street and has stopped calling.",
+  "sol": {
+   "etiket": "I'll go home."
+  },
+  "sag": {
+   "etiket": "One more goal."
+  }
+ },
+ "altyapi_buyuk_kulup_kampi": {
+  "metin": "The big club's academy has invited you to a two-week camp. The coach looked away as he handed over the envelope.",
+  "sol": {
+   "etiket": "I won't leave here."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "altyapi_herkesten_iyi": {
+  "metin": "The coach held you up as the example for the third time today. The talk stopped when you walked into the dressing room.",
+  "sol": {
+   "etiket": "I'll look at no one."
+  },
+  "sag": {
+   "etiket": "I'll tell the coach."
+  }
+ },
+ "altyapi_federasyon_izcisi": {
+  "metin": "Someone from the federation sits in the side stand. His notebook is open and he'll write down only one name from this match.",
+  "sol": {
+   "etiket": "I'll play as I always do.",
+   "sonuc_metni": "You didn't put a foot wrong. The man closed his notebook; the name he wrote wasn't yours."
+  },
+  "sag": {
+   "etiket": "I'll show what sets me apart.",
+   "sonuclar": [
+    "The man stood up before the final whistle and went straight to the coach.",
+    "You tried three extra dribbles. Each time the ball stayed with the opposition."
+   ]
+  }
+ },
+ "altyapi_yorulmayan": {
+  "metin": "In the running test there's a lap between you and second place. The coach read out the number so everyone could hear.",
+  "sol": {
+   "etiket": "I got tired too."
+  },
+  "sag": {
+   "etiket": "I'll run another lap."
+  }
+ },
+ "esik_on_bir_ilan": {
+  "metin": "The coach read out the starting eleven. Your name replaced a man who has played there ten years, and he didn't move.",
+  "sol": {
+   "etiket": "I'll go to him."
+  },
+  "sag": {
+   "etiket": "I'll say nothing."
+  }
+ },
+ "esik_cift_idman": {
+  "metin": "There's another session tonight. No one will know, no one will pay, and in the morning you'll be on the pitch again.",
+  "sol": {
+   "etiket": "I'll rest."
+  },
+  "sag": {
+   "etiket": "I'll come."
+  }
+ },
+ "zirve_genclerin_modeli": {
+  "metin": "The academy kids have memorised your warm-up and do it in the same order. One even bought the same boots as yours.",
+  "sol": {
+   "etiket": "I'll ignore it."
+  },
+  "sag": {
+   "etiket": "I'll call them over."
+  }
+ },
+ "zirve_mac_kacirmadi": {
+  "metin": "Three seasons without missing a match. The doctor doesn't say it like good news.",
+  "sol": {
+   "etiket": "I'll sit one out."
+  },
+  "sag": {
+   "etiket": "I won't break the run."
+  }
+ },
+ "direnc_hala_en_hizli": {
+  "metin": "You came first in the pre-season test. The twenty-three-year-old looked at the list twice.",
+  "sol": {
+   "etiket": "I'll say nothing."
+  },
+  "sag": {
+   "etiket": "I'll tell the kid the time."
+  }
+ },
+ "direnc_altyapi_teklifi": {
+  "metin": "The club wants you to work with the academy two days a week. There's not one line about playing in the offer.",
+  "sol": {
+   "etiket": "I'm still a player."
+  },
+  "sag": {
+   "etiket": "I'll accept."
+  }
+ },
+ "veda_son_test": {
+  "metin": "The doctor looked at the numbers twice. “These are the results of a twenty-eight-year-old,” he said. Then he looked at the calendar.",
+  "sol": {
+   "etiket": "One more season."
+  },
+  "sag": {
+   "etiket": "I'll stop here."
+  }
+ },
+ "altyapi_krampon_borcu": {
+  "metin": "The toe of your boot has split. Mum said nothing, only looked at the grocer's tab book.",
+  "sol": {
+   "etiket": "I'll tape it, it'll do."
+  },
+  "sag": {
+   "etiket": "I'll tell the coach."
+  }
+ },
+ "esik_kira_gecikti": {
+  "metin": "The rent is two months late. The landlord left a note on the door, and your mother folded it before you could see.",
+  "sol": {
+   "etiket": "I'll ask for an advance."
+  },
+  "sag": {
+   "etiket": "I'll work after training."
+  }
+ },
+ "zirve_abi_borcu": {
+  "metin": "Your brother wants to open a shop. He didn't name the figure, just said \"you know best\" and stirred his tea.",
+  "sol": {
+   "etiket": "Not now."
+  },
+  "sag": {
+   "etiket": "Whatever it costs.",
+   "sonuclar": [
+    "The shop took off. Your brother put his first earnings in an envelope and brought it to you. You wouldn't take it.",
+    "The shop lasted six months. Your brother no longer answers the phone on the first ring."
+   ]
+  }
+ },
+ "direnc_ikinci_is": {
+  "metin": "Your partner found a shift. Training in the morning, the counter in the evening. “Just this winter,” she said, not looking at you.",
+  "sol": {
+   "etiket": "I'm a footballer."
+  },
+  "sag": {
+   "etiket": "Just this winter."
+  }
+ },
+ "veda_menajer_son_teklif": {
+  "metin": "Your agent called one last time. The job he described had nothing to do with the pitch, and he went quiet because he knew it.",
+  "sol": {
+   "etiket": "I'll stay on the pitch."
+  },
+  "sag": {
+   "etiket": "I'm listening."
+  }
+ },
+ "esik_adin_kotu": {
+  "metin": "A reporter waits at the door. “I've written what's being said about you. Want to answer?”",
+  "sol": {
+   "etiket": "Stick with what you wrote."
+  },
+  "sag": {
+   "etiket": "Sit, I'll tell you.",
+   "sonuclar": [
+    "The interview came out fine. The next day two people at the ground met your eye.",
+    "They cut a sentence in the middle and made it a headline. Nobody read the rest."
+   ]
+  }
+ },
+ "zirve_tribun_islik": {
+  "metin": "As you came out to warm up, the stand whistled. The captain came over, patted your shoulder, said nothing.",
+  "sol": {
+   "etiket": "I'll stay on the side."
+  },
+  "sag": {
+   "etiket": "I want the first ball.",
+   "sonuclar": [
+    "On the first touch you beat two men. The whistling stopped, then turned into another sound.",
+    "You lost the first ball. This time the whistles came with names."
+   ]
+  }
+ },
+ "direnc_kadro_disi": {
+  "metin": "The coach put up the list. Your name isn't on it. He's waiting at the door, looks like he'll talk, but doesn't begin.",
+  "sol": {
+   "etiket": "I won't ask."
+  },
+  "sag": {
+   "etiket": "Why?",
+   "sonuclar": [
+    "He explained. It wasn't what you thought. At the weekend you were in the reserves' dressing room.",
+    "“Let's not discuss this here,” he said, and didn't. It never came up again."
+   ]
+  }
+ },
+ "veda_veda_maci_yok": {
+  "metin": "Nobody mentions a testimonial. The captain said “the club's tight this year”, then looked away.",
+  "sol": {
+   "etiket": "No need anyway."
+  },
+  "sag": {
+   "etiket": "I'll arrange it."
+  }
+ },
+ "direnc_dizde_su": {
+  "metin": "There's fluid on your knee. The doctor says, “You can play with an injection, but we can't do it every month.”",
+  "sol": {
+   "etiket": "I'll rest."
+  },
+  "sag": {
+   "etiket": "Give me the injection.",
+   "sonuclar": [
+    "No pain for ninety minutes. It came back at night, on the bus, but you'd played the match.",
+    "You woke up with a swollen knee. The doctor looked, said nothing, only wrote a date."
+   ]
+  }
+ },
+ "direnc_yarim_saat": {
+  "metin": "The coach asked, “Can you play half an hour?” The answer was inside the question.",
+  "sol": {
+   "etiket": "I can't."
+  },
+  "sag": {
+   "etiket": "I can."
+  }
+ },
+ "veda_merdiven": {
+  "metin": "Your partner saw you on the stairs. She didn't say “again this morning?”, she just held out her hand.",
+  "sol": {
+   "etiket": "I don't need support."
+  },
+  "sag": {
+   "etiket": "You took her hand."
+  }
+ },
+ "veda_ayak_kesildi": {
+  "metin": "A simple pass. The ball got away from your foot and nobody laughed. That they didn't was worse.",
+  "sol": {
+   "etiket": "I want another go."
+  },
+  "sag": {
+   "etiket": "That's enough for today."
+  }
+ },
+ "direnc_kurs_brosuru": {
+  "metin": "The coach left the course brochure on your desk. “You'll need it one day,” he said, looking at you as he said “one day”.",
+  "sol": {
+   "etiket": "I've still got time."
+  },
+  "sag": {
+   "etiket": "I'll have a look."
+  }
+ },
+ "zirve_sessiz_calisma": {
+  "metin": "The captain sat beside you. “Don't speak for a season. No interviews, no celebrations. Come and work.”",
+  "sol": {
+   "etiket": "I don't work like that."
+  },
+  "sag": {
+   "etiket": "I'll try."
+  }
+ },
+ "zirve_sessiz_ilk_ay": {
+  "metin": "A month has passed. No one noticed. The coach just nodded as he passed, nothing more.",
+  "sol": {
+   "etiket": "Enough, let me show them."
+  },
+  "sag": {
+   "etiket": "Carry on."
+  }
+ },
+ "zirve_sessiz_sinav": {
+  "metin": "The coach paused reading the list and looked at you. “You're starting. Tell no one.”",
+  "sol": {
+   "etiket": "I'm not ready."
+  },
+  "sag": {
+   "etiket": "Okay.",
+   "sonuclar": [
+    "For ninety minutes nobody shouted your name. After the match the dressing room stood up.",
+    "You came off at half-time. The stand didn't applaud, but didn't whistle either. The coach said “next time”."
+   ]
+  }
+ },
+ "esik_taktik_hata": {
+  "metin": "After the match the captain asked in front of everyone: “Do you know who lost the ball?”",
+  "sol": {
+   "etiket": "I'll stay quiet."
+  },
+  "sag": {
+   "etiket": "I take the blame.",
+   "sonuclar": [
+    "The captain nodded. The dressing room looked at you, and nobody said a word.",
+    "The captain said “So it was you.” Your name wasn't in the next squad."
+   ]
+  }
+ },
+ "direnc_arkadasi_kollamak": {
+  "metin": "The night before a match, a friend caused trouble. The coach asks what you saw, eyes never leaving you.",
+  "sol": {
+   "etiket": "I'll tell what I saw."
+  },
+  "sag": {
+   "etiket": "I'll say I don't know.",
+   "sonuclar": [
+    "The coach didn't push. Your friend now owes you one.",
+    "The truth came out another way. The coach knew you'd lied, and no longer trusts you."
+   ]
+  }
+ },
+ "zirve_derbi_kirmizi": {
+  "metin": "The opponent whispered something in your ear while the referee looked the other way. The stand waits for your reaction.",
+  "sol": {
+   "etiket": "I'll walk away."
+  },
+  "sag": {
+   "etiket": "I'll answer back.",
+   "sonuclar": [
+    "You answered with a goal, not a fist. The stand roared your name.",
+    "You got a red card. The federation banned you for three matches and the penalty clause in your contract kicked in."
+   ]
+  }
+ },
+ "veda_sozlesme_tehdidi": {
+  "metin": "The club put its final offer down, a low one. Your agent says, “Let's leak it to the press, let them be ashamed.”",
+  "sol": {
+   "etiket": "I'll sign quietly."
+  },
+  "sag": {
+   "etiket": "Let's leak it.",
+   "sonuclar": [
+    "The club backed down and improved the offer. The fans came out on your side.",
+    "The club hardened: “Then don't sign at all.” The offer came off the table entirely."
+   ]
+  }
+ },
+ "direnc_basin_hedef_gosterme": {
+  "metin": "At the press conference the coach blamed the bad run on your age. Now the microphone is yours.",
+  "sol": {
+   "etiket": "I'll deflect politely."
+  },
+  "sag": {
+   "etiket": "Look at my form, not my age.",
+   "sonuclar": [
+    "Your words made the headlines and the fans stood behind you.",
+    "The coach didn't like what you said. He complained to the board and your name went before the disciplinary panel."
+   ]
+  }
+ },
+ "altyapi_arkadasin_elenmesi": {
+  "metin": "The coach will cut one from the squad. “You tell me,” he said, “you know them both.”",
+  "sol": {
+   "etiket": "I'll name my friend."
+  },
+  "sag": {
+   "etiket": "I'll leave it to you."
+  }
+ },
+ "esik_ikinci_forvet": {
+  "metin": "There's one striker's place, and it's you or your closest friend. The captain says “Talk to the coach.”",
+  "sol": {
+   "etiket": "I'll talk to the coach."
+  },
+  "sag": {
+   "etiket": "I'll stay quiet."
+  }
+ },
+ "direnc_tazminat_teklifi": {
+  "metin": "The club wants to terminate your contract for cash. A young player will sign in your place.",
+  "sol": {
+   "etiket": "I'll take the money and go."
+  },
+  "sag": {
+   "etiket": "I'll stay and resist."
+  }
+ },
+ "veda_zam_savunmasi": {
+  "metin": "A journalist pressed you: “How will you defend the ticket price rise to the fans?” The camera's on.",
+  "sol": {
+   "etiket": "I'll say what the club says."
+  },
+  "sag": {
+   "etiket": "I'm with the fans, I'll say."
+  }
+ },
+ "zirve_genc_oyuncu_mentorlugu": {
+  "metin": "The club wants you to mentor a young player. At the end of the summer he'll replace you, and everyone knows it.",
+  "sol": {
+   "etiket": "I'll teach him all I can."
+  },
+  "sag": {
+   "etiket": "I'll keep my distance."
+  }
+ },
+ "sokak_servis_borcu": {
+  "metin": "You're short for the match bus fare. The older boy took it from his pocket and held it out: “Pay me later.” Someone behind is laughing.",
+  "sol": {
+   "etiket": "I'll take it."
+  },
+  "sag": {
+   "etiket": "I'll walk."
+  }
+ },
+ "sokak_teneke_kutu": {
+  "metin": "Mum went next door. A tin box sits open on the table, with all the coins she's saved for your match money inside.",
+  "sol": {
+   "etiket": "I won't touch it."
+  },
+  "sag": {
+   "etiket": "I'll take one."
+  }
+ },
+ "sokak_dizin_pansuman": {
+  "metin": "Your knee is split open. Dad dresses the wound and never mentions tomorrow's match, and neither do you.",
+  "sol": {
+   "etiket": "I won't play tomorrow."
+  },
+  "sag": {
+   "etiket": "I'm fine, I'll play."
+  }
+ },
+ "zirve_abi_eski_bilet": {
+  "metin": "Your brother put an old bus ticket on the table. On the back he'd written \"debt\", the ink faded. He's smiling but left the ticket.",
+  "sol": {
+   "etiket": "I'll pay it with interest."
+  },
+  "sag": {
+   "etiket": "We'll settle on the pitch."
+  }
+ },
+ "esik_anne_teneke_kutu": {
+  "metin": "Your mother brought the old tin. “One was missing, I knew it,” she said, not smiling. This time the tin is full.",
+  "sol": {
+   "etiket": "Keep it, Mum."
+  },
+  "sag": {
+   "etiket": "I'll take it, and I'll pay."
+  }
+ },
+ "zirve_doktor_eski_yara": {
+  "metin": "The doctor touched an old scar on your knee. Whoever dressed it when you were a kid also taught you not to say it hurts.",
+  "sol": {
+   "etiket": "I'll say it now."
+  },
+  "sag": {
+   "etiket": "I'm used to it."
+  }
+ },
+ "esik_krampon_poseti": {
+  "metin": "Your father waits at the door with a bag. Your first boots are inside, toes split, the neighbourhood pitch's concrete still on the soles.",
+  "sol": {
+   "etiket": "Keep them, Dad."
+  },
+  "sag": {
+   "etiket": "I'll take them back."
+  }
+ },
+ "zirve_abi_tribunde": {
+  "metin": "At the very back of the stand is your brother. The moment you went in hard on the opponent's leg, he stood and clapped. Only he did.",
+  "sol": {
+   "etiket": "I won't look at him."
+  },
+  "sag": {
+   "etiket": "I'll talk after the match."
+  }
+ },
+ "esik_izin_gunu": {
+  "metin": "Your father took leave for the match. He never mentioned the day he didn't use at the trial; he's first in the ticket queue.",
+  "sol": {
+   "etiket": "Sit in the stand, Dad."
+  },
+  "sag": {
+   "etiket": "Come to the dressing room."
+  }
+ },
+ "zirve_anne_cekmece": {
+  "metin": "Your mother kept those two failing grades in a drawer. In the margin, the date of the day you played. She isn't angry, she just wrote it.",
+  "sol": {
+   "etiket": "I'm sorry, Mum."
+  },
+  "sag": {
+   "etiket": "It's all behind us, Mum."
+  }
+ },
+ "zirve_doktor_iki_dosya": {
+  "metin": "The doctor laid two injury files side by side. He counted the dates between with his finger: too short a gap.",
+  "sol": {
+   "etiket": "I'll wait three weeks."
+  },
+  "sag": {
+   "etiket": "The schedule's tight."
+  }
+ },
+ "direnc_anne_kapida": {
+  "metin": "Your mother came without warning. You'd always said “I'm fine” on the phone; her face at the door counted every injury.",
+  "sol": {
+   "etiket": "Stay a few days."
+  },
+  "sag": {
+   "etiket": "Away game tomorrow."
+  }
+ },
+ "zirve_mahalle_sahasi_kapaniyor": {
+  "metin": "The council is closing the neighbourhood pitch. An older local has gathered the kids, but no one coaches them. \"Come one evening,\" he said.",
+  "sol": {
+   "etiket": "I'll coach the kids."
+  },
+  "sag": {
+   "etiket": "I'll send money."
+  }
+ },
+ "zirve_sezon_arasi_masa": {
+  "metin": "Your mother and father at the same table, both looking at you. The off-season is coming and nobody can ask if you'll stay home.",
+  "sol": {
+   "etiket": "I'll spend it all at home."
+  },
+  "sag": {
+   "etiket": "Not this year."
+  }
+ },
+ "direnc_doktor_son_soz": {
+  "metin": "The doctor closed the file. \"The problem isn't the knee, it's how you carry the pain,\" he said, and wrote down a physio's name.",
+  "sol": {
+   "etiket": "I'll go."
+  },
+  "sag": {
+   "etiket": "I have my own way."
+  }
+ },
+ "zirve_gazeteci_bos_satir": {
+  "metin": "The journalist is writing your life story. At the education line his pen stopped: the year you quit school is still unanswered.",
+  "sol": {
+   "etiket": "Write it as it was."
+  },
+  "sag": {
+   "etiket": "Leave that line blank."
+  }
+ },
+ "zirve_hoca_telefonu": {
+  "metin": "Your youth academy coach called to congratulate you. Then he recalled the day you defied him and said nothing for a while.",
+  "sol": {
+   "etiket": "I'm sorry, coach."
+  },
+  "sag": {
+   "etiket": "I was right that day."
+  }
+ },
+ "direnc_mahalle_cocugu": {
+  "metin": "An academy coach called. The new kid gave your name on day one: he learned the game from you, on those evenings at the neighbourhood pitch.",
+  "sol": {
+   "etiket": "I'll go to his match."
+  },
+  "sag": {
+   "etiket": "I'll send him boots."
+  }
+ },
+ "zirve_avrupa_teklifi": {
+  "metin": "Your agent played the recording of yesterday's match, then pushed an envelope in a foreign language in front of you.",
+  "sol": {
+   "etiket": "I'll stay here."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "zirve_avrupa_izci_tribunde": {
+  "metin": "The captain pointed out a foreigner in the stand. After the match the man was waiting at your dressing room door.",
+  "sol": {
+   "etiket": "I'll stay here."
+  },
+  "sag": {
+   "etiket": "I'm listening."
+  }
+ },
+ "zirve_avrupa_ilk_hafta": {
+  "metin": "You don't understand what's said in the dressing room. The captain hands you a slip of paper with a single word on it.",
+  "sol": {
+   "etiket": "I'll sign up for lessons."
+  },
+  "sag": {
+   "etiket": "I'll talk on the pitch."
+  }
+ },
+ "zirve_avrupa_yedek_kulubesi": {
+  "metin": "The new coach sits you on the bench. Not a word of explanation, just a finger pointing at the substitutes' row.",
+  "sol": {
+   "etiket": "I'll be patient and work."
+  },
+  "sag": {
+   "etiket": "I'll knock on his door."
+  }
+ },
+ "zirve_avrupa_karar": {
+  "metin": "The season is over. Your agent sat down opposite you and asked one question: will you stay or go home?",
+  "sol": {
+   "etiket": "I'm staying.",
+   "sonuclar": [
+    "Your name is in the squad. Your body pays for this pace.",
+    "Another season on the bench. Nobody made this choice for you."
+   ]
+  },
+  "sag": {
+   "etiket": "I'm going home."
+  }
+ },
+ "zirve_avrupa_anne_telefonu": {
+  "metin": "Your mother called without working out the time difference. Pots clatter in the kitchen behind her, her voice shakes.",
+  "sol": {
+   "etiket": "Mum, I'll call later."
+  },
+  "sag": {
+   "etiket": "I'll take leave this week."
+  }
+ },
+ "direnc_avrupa_kalan": {
+  "metin": "Years have passed. Your partner says she wants to go back. The child talks to himself in this place's language.",
+  "sol": {
+   "etiket": "We stay."
+  },
+  "sag": {
+   "etiket": "We're going back."
+  }
+ },
+ "direnc_avrupa_eski_kulup": {
+  "metin": "The journalist puts the magazine on the table. Your name's on it, and a short line: couldn't cope.",
+  "sol": {
+   "etiket": "I won't answer."
+  },
+  "sag": {
+   "etiket": "I'll answer."
+  }
+ },
+ "veda_avrupa_forma": {
+  "metin": "In the neighbourhood a kid is wearing your old shirt, kicking the ball towards you. Your brother shouts, the kid doesn't care.",
+  "sol": {
+   "etiket": "Let him play."
+  },
+  "sag": {
+   "etiket": "Take the shirt back."
+  }
+ },
+ "br_sokak_kum_saha": {
+  "metin": "Big boys on the sand pitch. Shoes off, feet burning, but if you stay on the side nobody will pick you.",
+  "sol": {
+   "etiket": "I'll watch from the side."
+  },
+  "sag": {
+   "etiket": "I'll go in barefoot."
+  }
+ },
+ "br_sokak_anne_vardiya": {
+  "metin": "Mum is back from nights, straight to the kitchen, shoes still on. Your little brother is crying. Outside, the match is starting.",
+  "sol": {
+   "etiket": "I'll look after him."
+  },
+  "sag": {
+   "etiket": "I'll run to the pitch."
+  }
+ },
+ "br_sokak_top_patladi": {
+  "metin": "The neighbourhood's only ball burst on the wire. Dad stares at the flat ball in his hand, the kids wait for your answer.",
+  "sol": {
+   "etiket": "We'll stitch it up."
+  },
+  "sag": {
+   "etiket": "Let's buy a new one."
+  }
+ },
+ "br_sokak_yagmur_maci": {
+  "metin": "It started to rain and the pitch has turned to mud. The boy from the other team wants a dare: the loser goes barefoot.",
+  "sol": {
+   "etiket": "I won't play in the rain."
+  },
+  "sag": {
+   "etiket": "You're on.",
+   "sonuclar": [
+    "In the last minute you slid in the mud and won the ball. Everyone is shouting at you, and this time you're smiling.",
+    "You lost. Your feet are cut, the other team walks off the pitch laughing."
+   ]
+  }
+ },
+ "br_altyapi_otobus_parasi": {
+  "metin": "The club is on the other side of the city. The way there means two buses a day, and the change in your pocket won't last the week.",
+  "sol": {
+   "etiket": "I'll walk."
+  },
+  "sag": {
+   "etiket": "Dad will buy the ticket."
+  }
+ },
+ "br_altyapi_kalabalik_secme": {
+  "metin": "Hundreds of kids on the pitch, one line. The coach points at every third boy, and your turn is coming.",
+  "sol": {
+   "etiket": "I'll step out of line."
+  },
+  "sag": {
+   "etiket": "I'll step forward.",
+   "sonuclar": [
+    "The coach wrote your name in his book. You're on the club's list, you ran to the far side of the pitch.",
+    "The coach walked past you. The boys left in line were cut before you, and you turn to look behind."
+   ]
+  }
+ },
+ "br_kopru_menajer_video": {
+  "metin": "A man has filmed your match on his phone and is talking about a club in Turkey. He shows you the video, the sound keeps cutting out.",
+  "sol": {
+   "etiket": "I'll stay."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "br_kopru_baba_karari": {
+  "metin": "Dad talks about a trial in Turkey, through someone he knows. The ticket would be on credit. The papers are already laid out.",
+  "sol": {
+   "etiket": "I'll stay."
+  },
+  "sag": {
+   "etiket": "Let's go.",
+   "sonuclar": [
+    "The trial went well. At the airport your dad hugged you, the ticket debt will be cleared in a year.",
+    "The trial didn't work out, and you came back. The debt is still there, and your dad doesn't speak for two days."
+   ]
+  }
+ },
+ "br_tr_ilk_kis": {
+  "metin": "The first snow is falling, the pitch has frozen. The coach says something, you don't know the language, the kids laugh.",
+  "sol": {
+   "etiket": "I'll nod."
+  },
+  "sag": {
+   "etiket": "I'll warm up by running."
+  }
+ },
+ "br_tr_anne_telefonu": {
+  "metin": "Mum is calling, the sound of the sand pitch behind her. She asks how much you earn, and you don't know what to say.",
+  "sol": {
+   "etiket": "I'll send it home."
+  },
+  "sag": {
+   "etiket": "I'll keep it for myself."
+  }
+ },
+ "br_tr_lakap": {
+  "metin": "The dressing room gave you a nickname. Nobody can say your name right, everyone makes a different sound.",
+  "sol": {
+   "etiket": "I'll laugh it off."
+  },
+  "sag": {
+   "etiket": "I'll correct them."
+  }
+ },
+ "br_tr_eve_donus_teklifi": {
+  "metin": "The club from the city you were born in wants you. Your agent put the envelope on the table, your old shirt number written on it.",
+  "sol": {
+   "etiket": "I'll stay."
+  },
+  "sag": {
+   "etiket": "I'll go back."
+  }
+ },
+ "br_zirve_kiyi_kulubu": {
+  "metin": "A local journalist asks: everyone went across the ocean, why are you here?",
+  "sol": {
+   "etiket": "I'll stay here."
+  },
+  "sag": {
+   "etiket": "I'm not like them."
+  }
+ },
+ "br_veda_kum_saha": {
+  "metin": "The sand pitch of your childhood is still there. A barefoot kid kicks the ball to you; he doesn't know who you are.",
+  "sol": {
+   "etiket": "I'll kick it back."
+  },
+  "sag": {
+   "etiket": "I'll stay and play."
+  }
+ },
+ "de_sokak_suni_cim": {
+  "metin": "Your first whistle-blown training on artificial turf. The coach hands out numbered bibs, and yours comes down to your knees.",
+  "sol": {
+   "etiket": "I'd like to swap it."
+  },
+  "sag": {
+   "etiket": "I'll wear it and play."
+  }
+ },
+ "de_sokak_baba_vardiya": {
+  "metin": "Dad is back from his shift, his shoes still muddy. Your report is on the table, and so is the match ticket.",
+  "sol": {
+   "etiket": "I'll hand over the report."
+  },
+  "sag": {
+   "etiket": "I'll go to the match."
+  }
+ },
+ "de_sokak_muzik_dersi": {
+  "metin": "Mum has signed you up for music lessons two days a week. Both are training days.",
+  "sol": {
+   "etiket": "I'll go to the lesson."
+  },
+  "sag": {
+   "etiket": "I'll go to training."
+  }
+ },
+ "de_sokak_yaz_kampi": {
+  "metin": "At summer camp every kid has his own ball, his own locker. In the evening match nobody passes; everyone plays for the man on the touchline.",
+  "sol": {
+   "etiket": "I won't pass either."
+  },
+  "sag": {
+   "etiket": "I'll pass."
+  }
+ },
+ "de_altyapi_kasaba_takimi": {
+  "metin": "The town's team or the big city club's academy. Your brother has put both shirts on the table.",
+  "sol": {
+   "etiket": "I'll stay in town."
+  },
+  "sag": {
+   "etiket": "I'll choose the big club.",
+   "sonuclar": [
+    "The offer came. The shirt is big, the door is big.",
+    "You came back from the trial. The coach doesn't even remember you."
+   ]
+  }
+ },
+ "de_altyapi_okul_mektubu": {
+  "metin": "Two papers from the academy: a move to a sports school, or your old school with evening training. The coach laid both out.",
+  "sol": {
+   "etiket": "Sports school."
+  },
+  "sag": {
+   "etiket": "My own school."
+  }
+ },
+ "de_kopru_kiralik_teklif": {
+  "metin": "You're blocked at the academy. An agent says a club in Turkey wants you on loan; you'd play there.",
+  "sol": {
+   "etiket": "I'll stay."
+  },
+  "sag": {
+   "etiket": "I'll go."
+  }
+ },
+ "de_kopru_yedek_kaldi": {
+  "metin": "No shirt for you at the club here. Your father keeps bringing up the trial invitation from Türkiye: 'you'd play there.'",
+  "sol": {
+   "etiket": "I'll stay."
+  },
+  "sag": {
+   "etiket": "Let's try.",
+   "sonuclar": [
+    "The trial worked. At the airport your father hugged you.",
+    "The trial didn't work, and you came back. Your father hasn't spoken for two days."
+   ]
+  }
+ },
+ "de_tr_yabanci": {
+  "metin": "The dressing room calls you 'the foreigner', nobody knows your name. You're the only one who arrives at training on the dot.",
+  "sol": {
+   "etiket": "I'll stay quiet."
+  },
+  "sag": {
+   "etiket": "I'll answer back."
+  }
+ },
+ "de_tr_baba_telefonu": {
+  "metin": "Dad is calling: he watches your matches online, the stream always freezes. He asks when you're coming back.",
+  "sol": {
+   "etiket": "We'll talk tomorrow."
+  },
+  "sag": {
+   "etiket": "You tell me, I'm listening."
+  }
+ },
+ "de_tr_gazeteci_sorusu": {
+  "metin": "The journalist asks: did you come here on holiday, or to play?",
+  "sol": {
+   "etiket": "I'll say to play."
+  },
+  "sag": {
+   "etiket": "You'll see on the pitch."
+  }
+ },
+ "de_zirve_tribun_pankarti": {
+  "metin": "In the away end, a banner with your name on it. Not in a good way.",
+  "sol": {
+   "etiket": "I won't look at the banner."
+  },
+  "sag": {
+   "etiket": "I'll wave."
+  }
+ },
+ "de_veda_eski_oda": {
+  "metin": "Your mother never touched your old room. Your first shirt's on the wall, your childhood cup on the shelf.",
+  "sol": {
+   "etiket": "I'll stay one night."
+  },
+  "sag": {
+   "etiket": "I'll pack up the things."
+  }
+ }
+}

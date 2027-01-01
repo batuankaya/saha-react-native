@@ -1,0 +1,82 @@
+{
+  "mahalle_sahasi": {
+    "ad": "Mahalle Sahası",
+    "gorunus": "A concrete street pitch, a goal with a torn net, apartment blocks behind, late afternoon light",
+    "dosya": "mahalle_sahasi.png",
+    "bolge": {
+      "br": {
+        "dosya": "mahalle_sahasi_br.png",
+        "gorunus": "A bare sand and dirt pitch on a hillside, goalposts made of crooked wooden poles, stacked brick houses with tin roofs climbing the slope behind, tangled overhead wires, hot late afternoon light"
+      },
+      "de": {
+        "dosya": "mahalle_sahasi_de.png",
+        "gorunus": "A small fenced cage pitch with a rubber floor between tidy apartment blocks, metal mini goals, bicycles leaning on the fence, bare trees, grey overcast light"
+      }
+    }
+  },
+  "altyapi_tesisi": {
+    "ad": "Altyapı Tesisi",
+    "gorunus": "A grass training pitch, a practice net, the club building behind, morning mist",
+    "dosya": "altyapi_tesisi.png",
+    "bolge": {
+      "br": {
+        "dosya": "altyapi_tesisi_br.png",
+        "gorunus": "A worn training pitch with patchy grass and red earth, a low concrete club building with a rusty corrugated roof, palm trees behind the fence, humid morning haze"
+      },
+      "de": {
+        "dosya": "altyapi_tesisi_de.png",
+        "gorunus": "A flawless artificial turf pitch with crisp white lines, tall floodlights, a modern glass and steel club building behind, cold clear morning"
+      }
+    }
+  },
+  "soyunma_odasi": {
+    "ad": "Soyunma Odası",
+    "gorunus": "A changing room, plain shirts on hooks, a wooden bench, tiled floor, a single bulb",
+    "dosya": "soyunma_odasi.png"
+  },
+  "stadyum": {
+    "ad": "Stadyum",
+    "gorunus": "A packed stand, floodlight pylons, a night match",
+    "dosya": "stadyum.png"
+  },
+  "hastane": {
+    "ad": "Hastane",
+    "gorunus": "A white hospital corridor, a gurney, fluorescent light, cold tones",
+    "dosya": "hastane.png"
+  },
+  "otobus": {
+    "ad": "Takım Otobüsü",
+    "gorunus": "The inside of a coach, rows of seats, city lights at night through the window",
+    "dosya": "otobus.png"
+  },
+  "mutfak": {
+    "ad": "Ev Mutfağı",
+    "gorunus": "A small kitchen, an oilcloth-covered table, a tulip tea glass, a warm yellow lamp",
+    "dosya": "mutfak.png",
+    "bolge": {
+      "br": {
+        "dosya": "mutfak_br.png",
+        "gorunus": "A cramped kitchen with bare brick walls, a two-ring gas stove with a dented pot, a small table with a plastic cloth, a single window looking onto tin roofs, warm evening light"
+      },
+      "de": {
+        "dosya": "mutfak_de.png",
+        "gorunus": "A narrow tidy apartment kitchen, white cabinets, a kettle and a coffee pot on the counter, a radiator under the window, grey winter light and apartment blocks outside"
+      }
+    }
+  },
+  "basin_odasi": {
+    "ad": "Basın Odası",
+    "gorunus": "A press conference table, a row of microphones, a plain unmarked backdrop board, camera flashes",
+    "dosya": "basin_odasi.png"
+  },
+  "antrenman": {
+    "ad": "Antrenman Sahası",
+    "gorunus": "Training cones, a ball net, an empty stand, midday sun",
+    "dosya": "antrenman.png"
+  },
+  "otel_odasi": {
+    "ad": "Otel Odası",
+    "gorunus": "A single hotel room, an open suitcase, the city through a gap in the curtains",
+    "dosya": "otel_odasi.png"
+  }
+}
